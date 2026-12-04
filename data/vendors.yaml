@@ -29,6 +29,10 @@
   name: Firecrawl
   site: https://firecrawl.dev
   kind: Scraping & crawling API
+- id: groundsocial
+  name: Groundsocial
+  site: https://groundsocial.dev
+  kind: Social & web data API
 - id: hasdata
   name: HasData
   site: https://hasdata.com
