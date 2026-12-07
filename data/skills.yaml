@@ -395,6 +395,7 @@
   paid_api: true
   capabilities: [crawling, structured-extraction, markdown-output, js-rendering]
   install: npx skills add stqnbapxao-source/structmint-b2b-automation-kit --skill structmint-automation
+  skills_sh: stqnbapxao-source/structmint-b2b-automation-kit/structmint-automation
   added: 2026-12-07
 
 # --------------------------------------------------------------------------
