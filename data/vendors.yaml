@@ -69,6 +69,10 @@
   name: Steel
   site: https://steel.dev
   kind: Cloud browsers
+- id: structmint
+  name: StructMint
+  site: https://apify.com/structmint
+  kind: Document, media and SEO extraction Actors
 - id: tavily
   name: Tavily
   site: https://tavily.com
