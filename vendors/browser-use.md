@@ -9,7 +9,7 @@ Open-source browser agent · [https://browser-use.com](https://browser-use.com)
 |---|---|---:|---:|---:|
 | [browser-use skills](https://docs.browser-use.com/open-source/examples/skills/overview) | Browser Automation | 123K | – | 55.0 |
 
-- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 123K (+565 this week) · 🆓 Free · `Browser`</sub>
+- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 123K (+540 this week) · 🆓 Free · `Browser`</sub>
 
 <details><summary>Install</summary>
 
