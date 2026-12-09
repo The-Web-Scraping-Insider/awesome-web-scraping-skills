@@ -33,6 +33,10 @@
   name: HasData
   site: https://hasdata.com
   kind: Scraping APIs
+- id: keenable
+  name: Keenable
+  site: https://keenable.ai
+  kind: Search & fetch API for AI agents
 - id: microsoft
   name: Microsoft
   site: https://playwright.dev
