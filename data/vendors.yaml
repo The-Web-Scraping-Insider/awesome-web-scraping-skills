@@ -45,6 +45,10 @@
   name: Oxylabs
   site: https://oxylabs.io
   kind: Proxies, unblocker & scraping APIs
+- id: scrapeatlas
+  name: ScrapeAtlas
+  site: https://scrapeatlas.com
+  kind: Social media data API
 - id: scrapegraphai
   name: ScrapeGraphAI
   site: https://scrapegraphai.com

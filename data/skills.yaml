@@ -384,6 +384,18 @@
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
 
+- id: scrapeatlas-social-media-agent-skills
+  name: outlier-post-finder, comment-mining, social-listening-brief and more
+  vendor: scrapeatlas
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: ScrapeAtlas/social-media-agent-skills
+  description: Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data from 60 platforms through the ScrapeAtlas API or MCP server.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add ScrapeAtlas/social-media-agent-skills
+  added: 2026-12-09
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
