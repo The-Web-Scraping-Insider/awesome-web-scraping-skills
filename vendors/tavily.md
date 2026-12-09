@@ -7,9 +7,9 @@ Search & extraction API · [https://tavily.com](https://tavily.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [tavily-search](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) | Crawling, Search & Extraction | 500 | 42.3K | 66.6 |
+| [tavily-search](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) | Crawling, Search & Extraction | 500 | 42.5K | 66.4 |
 
-- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 500 (+1 this week) · ⬇ 42.3K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
+- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 500 (+1 this week) · ⬇ 42.5K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 

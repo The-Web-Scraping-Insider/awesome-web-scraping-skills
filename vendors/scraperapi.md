@@ -7,9 +7,9 @@ Scraping API · [https://www.scraperapi.com](https://www.scraperapi.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scraperapi-* (18 skills)](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) | Scraping APIs & Unblockers | 11 | 140 | 33.5 |
+| [scraperapi-* (18 skills)](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) | Scraping APIs & Unblockers | 11 | 141 | 33.4 |
 
-- [**scraperapi-* (18 skills)**](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) - Claude Code plugin with 18 skills and a hosted MCP server, covering onboarding, SDKs, crawling, scraper building, SERP data and price monitoring.<br><sub>⭐ 11 (+1 this week) · ⬇ 140 · 🔑 API key · `Anti-bot` · `Crawl` · `Search` · `SDK`</sub>
+- [**scraperapi-* (18 skills)**](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) - Claude Code plugin with 18 skills and a hosted MCP server, covering onboarding, SDKs, crawling, scraper building, SERP data and price monitoring.<br><sub>⭐ 11 (+1 this week) · ⬇ 141 · 🔑 API key · `Anti-bot` · `Crawl` · `Search` · `SDK`</sub>
 
 <details><summary>Install</summary>
 

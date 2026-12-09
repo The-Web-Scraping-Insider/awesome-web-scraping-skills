@@ -7,7 +7,7 @@ Scraping API · [https://www.zenrows.com](https://www.zenrows.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [zenrows, protected-fetch, extract, interact-browser, cost-control](https://www.zenrows.com/agents/skills) | Scraping APIs & Unblockers | 19 | – | 19.9 |
+| [zenrows, protected-fetch, extract, interact-browser, cost-control](https://www.zenrows.com/agents/skills) | Scraping APIs & Unblockers | 19 | – | 21.5 |
 
 - [**zenrows, protected-fetch, extract, interact-browser, cost-control**](https://www.zenrows.com/agents/skills) - A decision tree for picking the cheapest reliable method, anti-bot fetching, extraction to JSON or markdown, gated browser sessions and cost guardrails.<br><sub>⭐ 19 (+1 this week) · 🔑 API key · `Anti-bot` · `JS` · `JSON` · `Browser`</sub>
 
