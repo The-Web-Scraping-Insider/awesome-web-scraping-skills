@@ -384,6 +384,20 @@
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
 
+- id: structmint-automation
+  name: structmint-automation
+  vendor: structmint
+  type: official-vendor
+  category: crawling-search
+  repo: stqnbapxao-source/structmint-b2b-automation-kit
+  url: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation
+  description: Run OCR, audio transcription, bulk media downloads, PageSpeed audits, sitemap diffing, dataset deduplication and Sheets sync on Apify.
+  paid_api: true
+  capabilities: [crawling, structured-extraction, markdown-output, js-rendering]
+  install: npx skills add stqnbapxao-source/structmint-b2b-automation-kit --skill structmint-automation
+  skills_sh: stqnbapxao-source/structmint-b2b-automation-kit/structmint-automation
+  added: 2026-12-07
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
