@@ -45,6 +45,10 @@
   name: Oxylabs
   site: https://oxylabs.io
   kind: Proxies, unblocker & scraping APIs
+- id: piloterr
+  name: Piloterr
+  site: https://www.piloterr.com
+  kind: Scraping APIs
 - id: scrapegraphai
   name: ScrapeGraphAI
   site: https://scrapegraphai.com

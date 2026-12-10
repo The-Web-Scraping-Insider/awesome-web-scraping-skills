@@ -384,6 +384,19 @@
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
 
+- id: piloterr-skills
+  name: piloterr-website-capture, piloterr-web-search and more
+  vendor: piloterr
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: piloterr/skills
+  url: https://github.com/piloterr/skills/tree/main/skills
+  description: Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.
+  paid_api: true
+  capabilities: [structured-extraction, anti-bot, search, crawling]
+  install: npx skills add piloterr/skills --all
+  added: 2026-12-05
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
