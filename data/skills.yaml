@@ -660,6 +660,20 @@
   install: npx skills add redfox-data/redfox-community
   added: 2026-11-26
 
+- id: linkdigest-china-social-to-text
+  name: xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text
+  author: jcaiagent7143-ui
+  type: community
+  category: platform-specific
+  repo: jcaiagent7143-ui/linkdigest-mcp
+  url: https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills
+  catalog: true
+  description: Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.
+  paid_api: true
+  capabilities: [structured-extraction, markdown-output, search]
+  install: npx skills add jcaiagent7143-ui/linkdigest-mcp
+  added: 2026-12-10
+
 - id: pleaseprompto-google-ai-mode
   name: google-ai-mode-skill
   author: PleasePrompto
