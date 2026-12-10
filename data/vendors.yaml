@@ -73,6 +73,10 @@
   name: Tavily
   site: https://tavily.com
   kind: Search & extraction API
+- id: tinyfish
+  name: TinyFish
+  site: https://www.tinyfish.ai
+  kind: Web search, fetch & web agent API
 - id: vercel
   name: Vercel Labs
   site: https://github.com/vercel-labs/agent-browser

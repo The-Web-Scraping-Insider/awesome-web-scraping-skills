@@ -384,6 +384,21 @@
   install: npm install -g scrapeless-scraping-browser
   added: 2026-11-26
 
+- id: tinyfish-use-tinyfish
+  name: use-tinyfish
+  vendor: tinyfish
+  type: official-vendor
+  category: browser-automation
+  repo: tinyfish-io/tinyfish-cookbook
+  catalog: true
+  url: https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish
+  description: Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.
+  paid_api: true
+  capabilities: [search, js-rendering, markdown-output, browser-control, structured-extraction]
+  install: npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
+  skills_sh: tinyfish-io/tinyfish-cookbook/use-tinyfish
+  added: 2026-12-10
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
