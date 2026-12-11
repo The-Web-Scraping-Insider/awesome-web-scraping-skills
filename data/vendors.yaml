@@ -45,6 +45,10 @@
   name: Oxylabs
   site: https://oxylabs.io
   kind: Proxies, unblocker & scraping APIs
+- id: samedaydesk
+  name: SameDayDesk
+  site: https://agents.samedaydesk.com
+  kind: Hosted web extraction API
 - id: scrapegraphai
   name: ScrapeGraphAI
   site: https://scrapegraphai.com

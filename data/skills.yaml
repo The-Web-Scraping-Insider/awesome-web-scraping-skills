@@ -443,6 +443,20 @@
   skills_sh: d4vinci/scrapling/scrapling-official
   added: 2026-11-26
 
+- id: samedaydesk-web-extract
+  name: web-extract
+  vendor: samedaydesk
+  type: official-vendor
+  category: crawling-search
+  repo: epistemedeus/x402-url-extractor
+  catalog: true
+  url: https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-x402/skills/web-extract
+  description: Read one public HTTPS page as structured JSON or clean Markdown, with a keyless trial and per-call payment.
+  paid_api: true
+  capabilities: [structured-extraction, markdown-output]
+  install: npx skills add epistemedeus/x402-url-extractor --skill web-extract
+  added: 2026-12-11
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
