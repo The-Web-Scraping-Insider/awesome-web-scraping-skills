@@ -7,9 +7,9 @@ Scraping & crawling API · [https://github.com/xcrawl-api](https://github.com/xc
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [xcrawl-scrape, xcrawl-crawl](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) | Scraping APIs & Unblockers | 445 | 248 | 40.5 |
+| [xcrawl-scrape, xcrawl-crawl](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) | Scraping APIs & Unblockers | 444 | 249 | 40.5 |
 
-- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 445 · ⬇ 248 · 🔑 API key · `Crawl` · `JSON`</sub>
+- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 444 · ⬇ 249 · 🔑 API key · `Crawl` · `JSON`</sub>
 
 <details><summary>Install</summary>
 

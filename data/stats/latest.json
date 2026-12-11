@@ -3,44 +3,44 @@
     "aaaaqwq-web-scraping-automation": 583,
     "apify-actor-development": 11200,
     "apify-ultimate-scraper": 17600,
-    "brightdata-fetch": 463,
+    "brightdata-fetch": 481,
     "brightdata-scrape": 11400,
     "brightdata-search": 8000,
     "browserbase-skills": 6200,
-    "firecrawl-build": 64300,
-    "firecrawl-crawl": 82100,
-    "firecrawl-scrape": 85200,
+    "firecrawl-build": 64400,
+    "firecrawl-crawl": 82200,
+    "firecrawl-scrape": 85300,
     "igosuki-web-scraper": 57,
     "jamditis-web-scraping": 6500,
-    "microsoft-playwright-cli": 241300,
+    "microsoft-playwright-cli": 242000,
     "mindrally-scrapy": 2200,
     "mindrally-web-scraping": 4600,
-    "mvanhorn-scrape-creators": 584,
+    "mvanhorn-scrape-creators": 585,
     "redfox-china-social": 695,
     "scrapegraphai-just-scrape": 245000,
-    "scraperapi-skills": 141,
-    "scrapfly-scraper": 403,
-    "scrapling-official": 8400,
-    "sickn33-web-scraper": 144,
+    "scraperapi-skills": 142,
+    "scrapfly-scraper": 408,
+    "scrapling-official": 8500,
+    "sickn33-web-scraper": 145,
     "starchild-web-crawler": 4000,
-    "steel-skills": 980,
+    "steel-skills": 991,
     "tavily-crawl": 9800,
-    "tavily-search-extract": 42600,
-    "tdimino-scrapling": 80,
+    "tavily-search-extract": 42800,
+    "tdimino-scrapling": 82,
     "vercel-agent-browser": 2000000,
-    "xcrawl-skills": 248
+    "xcrawl-skills": 249
   },
   "repos": {
     "ComposioHQ/awesome-claude-skills": {
       "archived": false,
       "pushed_at": "2026-09-18T07:16:11Z",
-      "stars": 81388
+      "stars": 81463
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-08T12:34:31Z",
-      "stars": 108908
+      "pushed_at": "2026-12-11T18:51:43Z",
+      "stars": 109056
     },
     "DNYoussef/context-cascade": {
       "archived": false,
@@ -63,7 +63,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-02T02:57:12Z",
-      "stars": 126
+      "stars": 127
     },
     "al1enjesus/human-browser": {
       "stars": 19
@@ -71,13 +71,13 @@
     "apify/agent-skills": {
       "archived": false,
       "pushed_at": "2026-12-10T12:06:33Z",
-      "stars": 2538
+      "stars": 2539
     },
     "apify/awesome-skills": {
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-11-24T18:29:13Z",
-      "stars": 313
+      "stars": 315
     },
     "brettdavies/crawl4ai-skill": {
       "archived": false,
@@ -94,19 +94,19 @@
     "browser-use/browser-use": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-09T15:50:25Z",
-      "stars": 123195
+      "pushed_at": "2026-12-11T17:40:15Z",
+      "stars": 123246
     },
     "browserbase/skills": {
       "archived": false,
       "pushed_at": "2026-11-17T01:20:31Z",
-      "stars": 3764
+      "stars": 3765
     },
     "browserwing/browserwing": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-08-08T05:47:13Z",
-      "stars": 1426
+      "stars": 1425
     },
     "firecrawl/cli": {
       "archived": false,
@@ -116,7 +116,7 @@
     "firecrawl/skills": {
       "archived": false,
       "license": "ISC",
-      "pushed_at": "2026-12-10T00:52:10Z",
+      "pushed_at": "2026-12-10T21:41:12Z",
       "stars": 197
     },
     "gooseworks-ai/goose-skills": {
@@ -141,14 +141,14 @@
     "jmagly/ai-writing-guide": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-10T20:11:16Z",
+      "pushed_at": "2026-12-11T21:37:07Z",
       "stars": 237
     },
     "lackeyjb/playwright-skill": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-01T07:51:29Z",
-      "stars": 3360
+      "stars": 3364
     },
     "liangdabiao/amazon-sorftime-research-MCP-skill": {
       "stars": 215
@@ -156,37 +156,37 @@
     "microsoft/playwright-cli": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-10T18:11:11Z",
-      "stars": 15825
+      "pushed_at": "2026-12-10T22:28:10Z",
+      "stars": 15965
     },
     "mindrally/skills": {
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-10-08T23:38:39Z",
-      "stars": 327
+      "stars": 328
     },
     "mvanhorn/printing-press-library": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-10T10:08:51Z",
+      "pushed_at": "2026-12-11T19:59:37Z",
       "stars": 2192
     },
     "oxylabs/agent-skills": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-07T11:46:56Z",
+      "pushed_at": "2026-12-11T12:16:12Z",
       "stars": 865
     },
     "oxylabs/web-api-skills": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-09T14:15:00Z",
+      "pushed_at": "2026-12-11T10:31:29Z",
       "stars": 18
     },
     "redfox-data/redfox-community": {
       "archived": false,
       "pushed_at": "2026-11-24T07:29:18Z",
-      "stars": 477
+      "stars": 476
     },
     "scrapegraphai/just-scrape": {
       "archived": false,
@@ -197,7 +197,7 @@
     "scraperapi/scraperapi-skills": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-11-25T09:56:42Z",
+      "pushed_at": "2026-12-11T18:53:31Z",
       "stars": 11
     },
     "scrapfly/skills": {
@@ -209,8 +209,8 @@
     "sickn33/agentic-awesome-skills": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-10T12:47:38Z",
-      "stars": 51304
+      "pushed_at": "2026-12-11T21:23:24Z",
+      "stars": 51356
     },
     "starchild-ai-agent/official-skills": {
       "archived": false,
@@ -226,7 +226,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-03T17:39:57Z",
-      "stars": 501
+      "stars": 502
     },
     "tdimino/claude-code-minoan": {
       "archived": false,
@@ -237,13 +237,13 @@
     "vercel-labs/agent-browser": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-10T19:34:35Z",
-      "stars": 56050
+      "pushed_at": "2026-12-11T19:42:02Z",
+      "stars": 56118
     },
     "xcrawl-api/xcrawl-skills": {
       "archived": false,
       "pushed_at": "2026-03-20T08:47:16Z",
-      "stars": 445
+      "stars": 444
     },
     "zytelabs/claude-webscraping-skills": {
       "archived": false,
@@ -252,5 +252,5 @@
       "stars": 5
     }
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
