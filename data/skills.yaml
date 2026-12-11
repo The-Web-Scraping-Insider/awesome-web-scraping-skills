@@ -685,3 +685,17 @@
   capabilities: [anti-bot]
   install: npx skills add composiohq/awesome-claude-skills
   added: 2026-11-26
+
+- id: avalonreset-legends-firecrawl
+  name: cto-legends (legends-firecrawl)
+  author: avalonreset
+  type: community
+  category: scraping-apis
+  repo: avalonreset/legends-firecrawl
+  url: https://github.com/avalonreset/legends-firecrawl/tree/main/skills/cto-legends
+  catalog: true
+  description: Router skill that drives the lfc and lax CLIs to scrape, map and crawl through Firecrawl v2, query Alexandria data providers, and save every response to disk with SHA-256 provenance.
+  paid_api: true
+  capabilities: [js-rendering, crawling, search, markdown-output, open-source]
+  install: see https://cto-legends.com/modules/legends-firecrawl
+  added: 2026-12-11
