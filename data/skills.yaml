@@ -319,6 +319,20 @@
   skills_sh: tavily-ai/skills/tavily-search
   added: 2026-11-26
 
+- id: keenable-cli-skills
+  name: keenable, keenable-search, keenable-fetch and more
+  vendor: keenable
+  type: official-vendor
+  category: crawling-search
+  repo: keenableai/keenable-cli
+  url: https://github.com/keenableai/keenable-cli/tree/main/skills
+  description: Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.
+  paid_api: false
+  capabilities: [search, markdown-output]
+  install: npx skills add keenableai/keenable-cli
+  skills_sh: keenableai/keenable-cli/keenable
+  added: 2026-12-09
+
 - id: xcrawl-skills
   name: xcrawl-scrape, xcrawl-crawl
   vendor: xcrawl
