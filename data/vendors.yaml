@@ -69,6 +69,10 @@
   name: Steel
   site: https://steel.dev
   kind: Cloud browsers
+- id: suprsonic
+  name: Suprsonic
+  site: https://suprsonic.ai
+  kind: Search, scraping & enrichment API
 - id: tavily
   name: Tavily
   site: https://tavily.com

@@ -443,6 +443,20 @@
   skills_sh: d4vinci/scrapling/scrapling-official
   added: 2026-11-26
 
+- id: suprsonic-web-data
+  name: suprsonic-web-data
+  vendor: suprsonic
+  type: official-vendor
+  category: scraping-apis
+  repo: founden-bot/suprsonic-skills
+  url: https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data
+  description: Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.
+  paid_api: true
+  capabilities: [anti-bot, js-rendering, search, markdown-output, structured-extraction]
+  install: npx skills add founden-bot/suprsonic-skills
+  skills_sh: founden-bot/suprsonic-skills/suprsonic-web-data
+  added: 2026-12-11
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
