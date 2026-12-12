@@ -685,3 +685,17 @@
   capabilities: [anti-bot]
   install: npx skills add composiohq/awesome-claude-skills
   added: 2026-11-26
+
+- id: api-anything
+  name: api-anything
+  vendor: api-anything
+  type: official-tool
+  category: open-source
+  repo: goodnight000/api-anything
+  url: https://github.com/goodnight000/api-anything/tree/main/skills/api-anything
+  description: Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.
+  paid_api: false
+  capabilities: [structured-extraction, open-source]
+  install: npx skills add goodnight000/api-anything
+  skills_sh: goodnight000/api-anything/api-anything
+  added: 2026-12-11

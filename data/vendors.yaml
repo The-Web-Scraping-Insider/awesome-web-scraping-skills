@@ -89,3 +89,7 @@
   name: Zyte
   site: https://www.zyte.com
   kind: Scraping API & Scrapy
+- id: api-anything
+  name: API Anything
+  site: https://github.com/goodnight000/api-anything
+  kind: Open-source tool for calling websites as JSON APIs
