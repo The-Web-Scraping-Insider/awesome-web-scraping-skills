@@ -89,3 +89,8 @@
   name: Zyte
   site: https://www.zyte.com
   kind: Scraping API & Scrapy
+
+- id: dosaygo
+  name: DOSAYGO
+  site: https://gripui.com/docs
+  kind: Browser automation CLI & MCP server (paid license)
