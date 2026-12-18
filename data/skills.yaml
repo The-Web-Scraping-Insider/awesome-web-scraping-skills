@@ -486,6 +486,20 @@
   install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
   added: 2026-12-16
 
+- id: tensorust-apify-audits
+  name: apify-salary-band-audit, apify-catalog-image-preflight, apify-reels-creative-audit
+  vendor: tensorust
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: Mattbusel/tensorust-skills
+  catalog: true
+  url: https://github.com/Mattbusel/tensorust-skills/tree/main/skills
+  description: Extract pay ranges from LinkedIn job posts, match Shopify variants to image dimensions or compare Instagram Reels by interactions per play using Tensorust Actors on Apify.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add Mattbusel/tensorust-skills --skill apify-salary-band-audit apify-catalog-image-preflight apify-reels-creative-audit
+  added: 2026-12-18
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
