@@ -693,7 +693,7 @@
   category: browser-automation
   repo: DO-SAY-GO/grip-plugin
   url: https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui
-  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, with human handoff for logins and CAPTCHAs. Plugin is free; Grip needs a paid key from $129/yr.
+  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, with human handoff for logins and CAPTCHAs.
   paid_api: true
   capabilities: [browser-control]
   install: /plugin marketplace add DO-SAY-GO/grip-plugin
