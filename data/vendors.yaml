@@ -22,6 +22,10 @@
   name: Browser Use
   site: https://browser-use.com
   kind: Open-source browser agent
+- id: citrel
+  name: Citrel Reader
+  site: https://reader.citrel.ai
+  kind: URL to markdown API for agents
 - id: crawlbase
   name: Crawlbase
   site: https://crawlbase.com
