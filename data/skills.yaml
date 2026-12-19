@@ -880,3 +880,15 @@
   capabilities: [structured-extraction]
   install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
   added: 2026-12-12
+- id: plainprobe-youtube-transcript
+  name: youtube-transcript
+  vendor: plainprobe
+  type: official-vendor
+  category: platform-specific
+  repo: Plainprobe/plainprobe-skills
+  url: https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript
+  description: Get transcripts of YouTube videos, playlists, channels or search results as clean text, timestamped segments and RAG-ready chunks through the Plainprobe Actor on Apify.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript
+  added: 2026-12-18

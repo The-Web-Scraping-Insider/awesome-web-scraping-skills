@@ -150,3 +150,7 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
+- id: plainprobe
+  name: Plainprobe
+  site: https://apify.com/plainprobe
+  kind: YouTube transcript scraper on Apify
