@@ -880,3 +880,16 @@
   capabilities: [structured-extraction]
   install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
   added: 2026-12-12
+
+- id: transcriptfetch-youtube-transcript
+  name: youtube-transcript
+  vendor: transcriptfetch
+  type: official-vendor
+  category: platform-specific
+  repo: TranscriptFetch/youtube-transcript-skill
+  url: https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript
+  description: Get YouTube video transcripts with timestamps, with AI transcription when a video has no captions, and find videos by search, channel or playlist through the TranscriptFetch API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add TranscriptFetch/youtube-transcript-skill
+  added: 2026-12-19
