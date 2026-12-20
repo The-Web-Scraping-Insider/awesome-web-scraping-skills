@@ -150,3 +150,7 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
+- id: transcriptfetch
+  name: TranscriptFetch
+  site: https://transcriptfetch.com
+  kind: YouTube, TikTok and Instagram transcript API
