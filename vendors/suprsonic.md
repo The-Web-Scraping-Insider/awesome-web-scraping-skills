@@ -7,7 +7,7 @@ Search, scraping & enrichment API · [https://suprsonic.ai](https://suprsonic.ai
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [suprsonic-web-data](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) | Scraping APIs & Unblockers | 0 | – | 9.9 |
+| [suprsonic-web-data](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) | Scraping APIs & Unblockers | 0 | – | 10.0 |
 
 - [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
 

@@ -7,10 +7,10 @@ Scraping API · [https://scrapfly.io](https://scrapfly.io)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrapfly-scraper](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) | Scraping APIs & Unblockers | 6 | 432 | 36.1 |
-| [scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more](https://github.com/scrapfly/skills/tree/main/skills) | Crawling, Search & Extraction | 6 | – | 17.4 |
+| [scrapfly-scraper](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) | Scraping APIs & Unblockers | 6 | 435 | 36.0 |
+| [scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more](https://github.com/scrapfly/skills/tree/main/skills) | Crawling, Search & Extraction | 6 | – | 17.2 |
 
-- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 6 (+1 this week) · ⬇ 432 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
+- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 6 (+1 this week) · ⬇ 435 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
 
 <details><summary>Install</summary>

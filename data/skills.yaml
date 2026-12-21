@@ -188,6 +188,19 @@
   install: npx skills add apify/awesome-skills
   added: 2026-11-26
 
+- id: xfeedapi-timeline-search
+  name: x-timeline-search
+  vendor: xfeedapi
+  type: official-vendor
+  category: platform-specific
+  repo: xfeedapi/xfeedapi-mcp
+  url: https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search
+  description: Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add xfeedapi/xfeedapi-mcp --skill x-timeline-search
+  added: 2026-12-21
+
 - id: groundsocial-skills
   name: brand-mention-scan, creator-vetting, subreddit-research and more
   vendor: groundsocial
@@ -880,6 +893,34 @@
   capabilities: [structured-extraction]
   install: npx skills add Aurelix-Solutions-Hub/aurelix-skills
   added: 2026-12-12
+
+- id: soldfetch-ebay-data
+  name: ebay-data
+  vendor: soldfetch
+  type: official-vendor
+  category: platform-specific
+  repo: ecom-crawl/soldfetch-agent-skills
+  url: https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data
+  description: Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
+  skills_sh: ecom-crawl/soldfetch-agent-skills/ebay-data
+  added: 2026-12-21
+
+- id: fetchx-build-crawler
+  name: build-crawler
+  vendor: fetchx
+  type: official-vendor
+  category: scraper-building
+  repo: karthikbala/FetchX
+  url: https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler
+  description: Build a web crawler from the data the user wants, choosing the cheapest reliable route and checking results against values visible on the page.
+  paid_api: false
+  capabilities: [crawling, structured-extraction]
+  install: npx skills add karthikbala/FetchX --skill build-crawler
+  skills_sh: karthikbala/fetchx/build-crawler
+  added: 2026-12-21
 
 - id: transcriptfetch-youtube-transcript
   name: youtube-transcript

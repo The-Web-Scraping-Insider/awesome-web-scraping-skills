@@ -126,6 +126,10 @@
   name: XCrawl
   site: https://github.com/xcrawl-api
   kind: Scraping & crawling API
+- id: xfeedapi
+  name: XFeedAPI
+  site: https://xfeedapi.com
+  kind: Read-only API for public X (Twitter) data
 - id: zenrows
   name: ZenRows
   site: https://www.zenrows.com
@@ -150,6 +154,14 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
+- id: soldfetch
+  name: SoldFetch
+  site: https://soldfetch.com
+  kind: eBay listing data API
+- id: fetchx
+  name: FetchX
+  site: https://fetchx.ai
+  kind: Web scraping API and crawler builder
 - id: transcriptfetch
   name: TranscriptFetch
   site: https://transcriptfetch.com

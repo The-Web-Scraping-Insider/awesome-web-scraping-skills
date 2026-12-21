@@ -7,22 +7,26 @@ Skills built for one platform or data source (social networks, e-commerce, SERPs
 
 ## Official
 
-- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 42 · ⬇ 37 · 🔑 API key · `JSON` · `Search`</sub>
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) by [TubeAgentKit](https://getyoutubetranscript.com) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 42 · ⬇ 38 · 🔑 API key · `JSON` · `Search`</sub>
 - [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) by [LinkDigest](https://linkdigest.dev) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 5 · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
+- [**x-timeline-search**](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) by [XFeedAPI](https://xfeedapi.com) - Search public X (Twitter) posts and read timelines and replies as JSON with post URLs, timestamps and engagement counts.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
+- [**ebay-data**](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) by [SoldFetch](https://soldfetch.com) - Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
 npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
 npx skills add jcaiagent7143-ui/linkdigest-mcp
+npx skills add xfeedapi/xfeedapi-mcp --skill x-timeline-search
+npx skills add ecom-crawl/soldfetch-agent-skills --skill ebay-data
 ```
 
 </details>
 
 ## Community
 
-- [**pp-scrape-creators**](https://github.com/mvanhorn/printing-press-library/tree/main/cli-skills/pp-scrape-creators) by [@mvanhorn](https://github.com/mvanhorn) - Query Scrape Creators endpoints across 28 social platforms, with a local store for cross-platform queries.<br><sub>⭐ 2.2K† (+7 this week) · ⬇ 587 · 🔑 API key · `JSON`</sub>
-- [**xiaohongshu-crawler, douyin-works-crawler, wechat-channels-crawler**](https://github.com/redfox-data/redfox-community/tree/main/skills) by [@redfox-data](https://github.com/redfox-data) - Crawl Xiaohongshu, Douyin and WeChat Channels content through the credit-based Redfox API (instructions in Chinese).<br><sub>⭐ 480† (+4 this week) · ⬇ 695 · 🔑 API key · `JSON`</sub>
+- [**pp-scrape-creators**](https://github.com/mvanhorn/printing-press-library/tree/main/cli-skills/pp-scrape-creators) by [@mvanhorn](https://github.com/mvanhorn) - Query Scrape Creators endpoints across 28 social platforms, with a local store for cross-platform queries.<br><sub>⭐ 2.2K† (+7 this week) · ⬇ 589 · 🔑 API key · `JSON`</sub>
+- [**xiaohongshu-crawler, douyin-works-crawler, wechat-channels-crawler**](https://github.com/redfox-data/redfox-community/tree/main/skills) by [@redfox-data](https://github.com/redfox-data) - Crawl Xiaohongshu, Douyin and WeChat Channels content through the credit-based Redfox API (instructions in Chinese).<br><sub>⭐ 480† (+3 this week) · ⬇ 695 · 🔑 API key · `JSON`</sub>
 - [**google-ai-mode-skill**](https://github.com/PleasePrompto/google-ai-mode-skill) by [@PleasePrompto](https://github.com/PleasePrompto) - Query Google AI Mode through a stealth browser and return the answer as markdown with source citations.<br><sub>⭐ 295 · 🆓 Free · `Search` · `Browser`</sub>
 
 <details><summary>Install</summary>

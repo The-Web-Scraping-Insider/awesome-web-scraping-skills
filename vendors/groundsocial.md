@@ -7,7 +7,7 @@ Social & web data API · [https://groundsocial.dev](https://groundsocial.dev)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [brand-mention-scan, creator-vetting, subreddit-research and more](https://github.com/shivanshmehendiratta/groundsocial-skills) | Pre-built Scrapers & Data Feeds | 0 | – | 8.2 |
+| [brand-mention-scan, creator-vetting, subreddit-research and more](https://github.com/shivanshmehendiratta/groundsocial-skills) | Pre-built Scrapers & Data Feeds | 0 | – | 8.1 |
 
 - [**brand-mention-scan, creator-vetting, subreddit-research and more**](https://github.com/shivanshmehendiratta/groundsocial-skills) - Research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, comment mining, YouTube transcripts) on public data through the Groundsocial API or MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 
