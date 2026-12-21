@@ -154,3 +154,7 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
+- id: asoapi
+  name: ASOAPI
+  site: https://asoapi.dev
+  kind: App Store & Google Play intelligence API
