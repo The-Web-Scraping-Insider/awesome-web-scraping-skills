@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: scrapingrabbit
+  name: ScrapingRabbit
+  site: https://scrapingrabbit.com
+  kind: Web data API

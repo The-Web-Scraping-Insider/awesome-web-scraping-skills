@@ -499,6 +499,20 @@
   install: npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
   added: 2026-12-16
 
+- id: scrapingrabbit
+  name: scrapingrabbit
+  vendor: scrapingrabbit
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: scrapingrabbit/scrapingrabbit-skills
+  url: https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit
+  description: Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add scrapingrabbit/scrapingrabbit-skills
+  skills_sh: scrapingrabbit/scrapingrabbit-skills/scrapingrabbit
+  added: 2026-12-22
+
 # --------------------------------------------------------------------------
 # Official: open-source tool and library authors
 # --------------------------------------------------------------------------
