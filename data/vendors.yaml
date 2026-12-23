@@ -166,3 +166,7 @@
   name: Plainprobe
   site: https://apify.com/plainprobe
   kind: YouTube transcript scraper on Apify
+- id: citrel
+  name: Citrel Reader
+  site: https://reader.citrel.ai
+  kind: URL to markdown API for agents

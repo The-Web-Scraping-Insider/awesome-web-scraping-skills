@@ -611,6 +611,20 @@
   install: npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript
   added: 2026-12-18
 
+- id: citrel-url-to-markdown
+  name: citrel-url-to-markdown
+  vendor: citrel
+  type: official-vendor
+  category: scraping-apis
+  repo: guptaprakhariitr/citrel-skills
+  url: https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown
+  description: Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.
+  paid_api: false
+  capabilities: [js-rendering, markdown-output]
+  install: npx skills add guptaprakhariitr/citrel-skills
+  skills_sh: guptaprakhariitr/citrel-skills/citrel-url-to-markdown
+  added: 2026-12-19
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
