@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: plainprobe
+  name: Plainprobe
+  site: https://apify.com/plainprobe
+  kind: YouTube transcript scraper on Apify
