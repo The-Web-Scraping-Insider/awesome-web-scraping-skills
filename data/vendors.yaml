@@ -174,3 +174,7 @@
   name: HandleHaul
   site: https://handlehaul.com
   kind: Social media data API
+- id: dosaygo
+  name: DOSAYGO
+  site: https://gripui.com/docs
+  kind: Browser automation CLI & MCP server (paid license)

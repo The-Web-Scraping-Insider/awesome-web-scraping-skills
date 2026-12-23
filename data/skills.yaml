@@ -637,6 +637,19 @@
   install: npx skills add handlehaul/handlehaul-skill
   added: 2026-12-19
 
+- id: gripui-skill
+  name: gripui
+  vendor: dosaygo
+  type: official-vendor
+  category: browser-automation
+  repo: DO-SAY-GO/grip-plugin
+  url: https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui
+  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, with human handoff for logins and CAPTCHAs.
+  paid_api: true
+  capabilities: [browser-control]
+  install: /plugin marketplace add DO-SAY-GO/grip-plugin
+  added: 2026-12-13
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
