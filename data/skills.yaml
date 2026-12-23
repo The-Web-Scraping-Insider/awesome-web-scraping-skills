@@ -703,6 +703,20 @@
   install: npx skills add staticbox-co/staticbox --skill staticbox
   added: 2026-12-22
 
+- id: suprsonic-watch-video
+  name: watch-video
+  vendor: suprsonic
+  type: official-vendor
+  category: platform-specific
+  repo: founden-bot/suprsonic-skills
+  url: https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video
+  description: Watch a public video (YouTube, Instagram, TikTok and others) from its link through the Suprsonic API, which returns timed still pictures and the spoken words, with nothing to install.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add founden-bot/suprsonic-skills --skill watch-video
+  skills_sh: founden-bot/suprsonic-skills/watch-video
+  added: 2026-12-22
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
