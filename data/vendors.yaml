@@ -178,3 +178,7 @@
   name: DOSAYGO
   site: https://gripui.com/docs
   kind: Browser automation CLI & MCP server (paid license)
+- id: transcriptfetch
+  name: TranscriptFetch
+  site: https://transcriptfetch.com
+  kind: YouTube, TikTok and Instagram transcript API
