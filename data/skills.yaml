@@ -663,6 +663,19 @@
   install: npx skills add TranscriptFetch/youtube-transcript-skill
   added: 2026-12-19
 
+- id: asoapi-open-aso
+  name: open-aso
+  vendor: asoapi
+  type: official-vendor
+  category: platform-specific
+  repo: Weld00/open-aso
+  url: https://github.com/Weld00/open-aso/blob/main/SKILL.md
+  description: Run App Store and Google Play competitor teardowns, 1-2 star review pain-point clustering, breakout app scans, and ASO keyword audits via ASOAPI.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add Weld00/open-aso --skill open-aso
+  added: 2026-12-21
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------

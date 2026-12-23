@@ -182,3 +182,7 @@
   name: TranscriptFetch
   site: https://transcriptfetch.com
   kind: YouTube, TikTok and Instagram transcript API
+- id: asoapi
+  name: ASOAPI
+  site: https://asoapi.dev
+  kind: App Store & Google Play intelligence API
