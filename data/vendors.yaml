@@ -186,3 +186,7 @@
   name: ASOAPI
   site: https://asoapi.dev
   kind: App Store & Google Play intelligence API
+- id: scrapingrabbit
+  name: ScrapingRabbit
+  site: https://scrapingrabbit.com
+  kind: Web data API
