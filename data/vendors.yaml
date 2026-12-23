@@ -194,3 +194,7 @@
   name: StaticBox
   site: https://staticbox.co/?ref=github_skills
   kind: Cloud browsers
+- id: tabgecko
+  name: TabGecko
+  site: https://tabgecko.com
+  kind: Anti-detect browser with MCP & RPA

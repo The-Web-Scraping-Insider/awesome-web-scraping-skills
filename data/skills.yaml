@@ -717,6 +717,19 @@
   skills_sh: founden-bot/suprsonic-skills/watch-video
   added: 2026-12-22
 
+- id: tabgecko-browser
+  name: tabgecko-browser
+  vendor: tabgecko
+  type: official-vendor
+  category: browser-automation
+  repo: Sucukdeluxe/tabgecko-mcp
+  url: https://github.com/Sucukdeluxe/tabgecko-mcp/blob/main/SKILL.md
+  description: Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.
+  paid_api: false
+  capabilities: [anti-bot, browser-control, js-rendering, markdown-output, proxies]
+  install: npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
+  added: 2026-12-23
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
