@@ -110,6 +110,10 @@
   name: Suprsonic
   site: https://suprsonic.ai
   kind: Search, scraping & enrichment API
+- id: tabgecko
+  name: TabGecko
+  site: https://tabgecko.com
+  kind: Anti-detect browser with MCP & RPA
 - id: tavily
   name: Tavily
   site: https://tavily.com
