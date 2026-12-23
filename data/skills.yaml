@@ -921,3 +921,17 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: martllm-ads-studio
+  name: martllm-ads-studio
+  vendor: martllm
+  type: official-vendor
+  category: scraping-apis
+  repo: AL-Global-Org/martllm-claude-plugin
+  catalog: true
+  url: https://github.com/AL-Global-Org/martllm-claude-plugin/tree/main/plugins/martllm/skills/martllm-ads-studio
+  description: Read a product page into structured JSON, then render ad pictures and video from it.
+  paid_api: true
+  capabilities: [structured-extraction, js-rendering]
+  install: npx skills add AL-Global-Org/martllm-claude-plugin
+  added: 2026-12-23
