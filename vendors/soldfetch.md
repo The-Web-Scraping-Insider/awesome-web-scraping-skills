@@ -7,7 +7,7 @@ eBay listing data API · [https://soldfetch.com](https://soldfetch.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | Platform-Specific | 0 | – | 3.8 |
+| [ebay-data](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) | Platform-Specific | 0 | – | 3.7 |
 
 - [**ebay-data**](https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data) - Fetch public eBay sold and active listings, category results and item details for resale pricing research through SoldFetch MCP or REST.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 

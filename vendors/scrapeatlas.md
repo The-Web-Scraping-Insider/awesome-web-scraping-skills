@@ -7,9 +7,9 @@ Social media data API · [https://scrapeatlas.com](https://scrapeatlas.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [outlier-post-finder, comment-mining, social-listening-brief and more](https://github.com/ScrapeAtlas/social-media-agent-skills) | Pre-built Scrapers & Data Feeds | 126 | – | 26.7 |
+| [outlier-post-finder, comment-mining, social-listening-brief and more](https://github.com/ScrapeAtlas/social-media-agent-skills) | Pre-built Scrapers & Data Feeds | 127 | – | 26.6 |
 
-- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 126 · 🔑 API key · `JSON` · `Search`</sub>
+- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 127 · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 

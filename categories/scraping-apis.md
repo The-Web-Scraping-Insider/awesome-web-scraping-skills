@@ -7,18 +7,18 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 
 ## Official
 
-- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) by [Firecrawl](https://firecrawl.dev) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 713 (+5 this week) · ⬇ 85.6K · 🔑 API key · `JS` · `Markdown`</sub>
+- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) by [Firecrawl](https://firecrawl.dev) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 715 (+6 this week) · ⬇ 85.6K · 🔑 API key · `JS` · `Markdown`</sub>
 - [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) by [Bright Data](https://brightdata.com) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 275 (+2 this week) · ⬇ 11.5K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
-- [**just-scrape**](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) by [ScrapeGraphAI](https://scrapegraphai.com) - Search, scrape, crawl, extract structured data and monitor pages through the ScrapeGraph AI CLI.<br><sub>⭐ 78 · ⬇ 245K · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search`</sub>
-- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) by [Bright Data](https://brightdata.com) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 275 (+2 this week) · ⬇ 551 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
+- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) by [Bright Data](https://brightdata.com) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 275 (+2 this week) · ⬇ 554 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
 - [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) by [XCrawl](https://github.com/xcrawl-api) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 443 · ⬇ 251 · 🔑 API key · `Crawl` · `JSON`</sub>
-- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) by [Scrapfly](https://scrapfly.io) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 6 (+1 this week) · ⬇ 437 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
-- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) by [EveryInfra](https://everyinfra.com) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>⭐ 2.1K† · 🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
-- [**scraperapi-* (18 skills)**](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) by [ScraperAPI](https://www.scraperapi.com) - Claude Code plugin with 18 skills and a hosted MCP server, covering onboarding, SDKs, crawling, scraper building, SERP data and price monitoring.<br><sub>⭐ 11 · ⬇ 145 · 🔑 API key · `Anti-bot` · `Crawl` · `Search` · `SDK`</sub>
-- [**Web Scraper API skills**](https://github.com/oxylabs/web-api-skills/tree/main/skills) by [Oxylabs](https://oxylabs.io) - Skills for the Oxylabs Web Scraper API, wired to its MCP server when installed as a Claude Code plugin.<br><sub>⭐ 23 (+4 this week) · 🔑 API key · `Anti-bot` · `JSON`</sub>
+- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) by [Scrapfly](https://scrapfly.io) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 6 (+1 this week) · ⬇ 438 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
+- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) by [EveryInfra](https://everyinfra.com) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>⭐ 2.2K† · 🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
+- [**scraperapi-* (18 skills)**](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) by [ScraperAPI](https://www.scraperapi.com) - Claude Code plugin with 18 skills and a hosted MCP server, covering onboarding, SDKs, crawling, scraper building, SERP data and price monitoring.<br><sub>⭐ 11 · ⬇ 146 · 🔑 API key · `Anti-bot` · `Crawl` · `Search` · `SDK`</sub>
+- [**just-scrape**](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) by [ScrapeGraphAI](https://scrapegraphai.com) - Search, scrape, crawl, extract structured data and monitor pages through the ScrapeGraph AI CLI.<br><sub>⭐ 79 (+1 this week) · ⬇ 12 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search`</sub>
+- [**Web Scraper API skills**](https://github.com/oxylabs/web-api-skills/tree/main/skills) by [Oxylabs](https://oxylabs.io) - Skills for the Oxylabs Web Scraper API, wired to its MCP server when installed as a Claude Code plugin.<br><sub>⭐ 23 (+3 this week) · 🔑 API key · `Anti-bot` · `JSON`</sub>
 - [**zenrows, protected-fetch, extract, interact-browser, cost-control**](https://www.zenrows.com/agents/skills) by [ZenRows](https://www.zenrows.com) - A decision tree for picking the cheapest reliable method, anti-bot fetching, extraction to JSON or markdown, gated browser sessions and cost guardrails.<br><sub>⭐ 19 · 🔑 API key · `Anti-bot` · `JS` · `JSON` · `Browser`</sub>
 - [**suprsonic-web-data**](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) by [Suprsonic](https://suprsonic.ai) - Search Google (web, News, Shopping, Maps places and reviews) and turn pages into Markdown through the Suprsonic API, including JavaScript-rendered and bot-protected pages.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `JS` · `Search` · `Markdown` · `JSON`</sub>
-- [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) by [Zyte](https://www.zyte.com) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
+- [**fetcher, parser, scrapy and more**](https://github.com/zytelabs/claude-webscraping-skills) by [Zyte](https://www.zyte.com) - Fetch HTML through the Zyte API with fallback, generate parsers and selectors with AI, work with Scrapy, and take screenshots.<br><sub>⭐ 6 · 🔑 API key · `Anti-bot` · `JSON` · `SDK`</sub>
 - [**@decodo/agent-skills**](https://decodo.com/agent-skills) by [Decodo](https://decodo.com) - Route web data tasks and failed fetches to the Decodo CLI, MCP server or API, returning markdown by default.<br><sub>🔑 API key · `Anti-bot` · `Proxies` · `Markdown`</sub>
 - [**Olostep skills**](https://docs.olostep.com/integrations/clawhub) by [Olostep](https://www.olostep.com) - Six core skills for scraping, crawling and batch jobs, plus a bundled MCP server.<br><sub>🔑 API key · `Crawl` · `JS`</sub>
 
@@ -27,12 +27,12 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 ```bash
 npx skills add firecrawl/cli
 npx skills add brightdata/skills --skill scrape
-npx skills add scrapegraphai/just-scrape
 npx skills add brightdata/skills --skill fetch
 npx skills add xcrawl-api/xcrawl-skills
 npx skills add scrapfly/skills --skill scrapfly-scraper
 npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
 /plugin marketplace add scraperapi/scraperapi-skills
+npx skills add scrapegraphai/just-scrape
 npx skills add oxylabs/web-api-skills
 see https://www.zenrows.com/agents/skills
 npx skills add founden-bot/suprsonic-skills
@@ -45,7 +45,7 @@ see https://docs.olostep.com/integrations/clawhub
 
 ## Community
 
-- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 82.1K† (+415 this week) · 🔑 API key · `Anti-bot`</sub>
+- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 82.1K† (+372 this week) · 🔑 API key · `Anti-bot`</sub>
 
 <details><summary>Install</summary>
 

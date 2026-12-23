@@ -7,7 +7,7 @@ Hosted web extraction API · [https://agents.samedaydesk.com](https://agents.sam
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [web-extract](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) | Crawling, Search & Extraction | 1 | – | 10.6 |
+| [web-extract](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) | Crawling, Search & Extraction | 1 | – | 10.5 |
 
 - [**web-extract**](https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract) - Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.<br><sub>⭐ 1† · 🔑 API key · `JSON`</sub>
 
