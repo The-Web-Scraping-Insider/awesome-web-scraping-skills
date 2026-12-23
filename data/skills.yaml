@@ -579,8 +579,8 @@
   repo: epistemedeus/x402-data-gateway-skills
   catalog: true
   url: https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract
-  description: Read a public HTTPS page as Markdown or JSON within the free allowance, with separate authorization for paid batches.
-  paid_api: false
+  description: Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.
+  paid_api: true
   capabilities: [structured-extraction, markdown-output]
   install: npx skills add epistemedeus/x402-data-gateway-skills --skill web-extract
   added: 2026-12-11
@@ -615,7 +615,7 @@
   name: citrel-url-to-markdown
   vendor: citrel
   type: official-vendor
-  category: scraping-apis
+  category: crawling-search
   repo: guptaprakhariitr/citrel-skills
   url: https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown
   description: Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.
@@ -631,23 +631,24 @@
   type: official-vendor
   category: pre-built-scrapers
   repo: handlehaul/handlehaul-skill
-  description: Fetches public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.
+  url: https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul
+  description: Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.
   paid_api: true
   capabilities: [structured-extraction, search]
   install: npx skills add handlehaul/handlehaul-skill
   added: 2026-12-19
 
 - id: gripui-skill
-  name: gripui
+  name: gripui-cli
   vendor: dosaygo
   type: official-vendor
   category: browser-automation
   repo: DO-SAY-GO/grip-plugin
   url: https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui
-  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, with human handoff for logins and CAPTCHAs.
+  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.
   paid_api: true
   capabilities: [browser-control]
-  install: /plugin marketplace add DO-SAY-GO/grip-plugin
+  install: npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
   added: 2026-12-13
 
 - id: transcriptfetch-youtube-transcript
@@ -669,8 +670,7 @@
   type: official-vendor
   category: platform-specific
   repo: Weld00/open-aso
-  url: https://github.com/Weld00/open-aso/blob/main/SKILL.md
-  description: Run App Store and Google Play competitor teardowns, 1-2 star review pain-point clustering, breakout app scans, and ASO keyword audits via ASOAPI.
+  description: Fetch App Store and Google Play app details, reviews, charts and keyword data through ASOAPI for competitor and app store optimization research.
   paid_api: true
   capabilities: [structured-extraction, search]
   install: npx skills add Weld00/open-aso --skill open-aso
@@ -723,9 +723,8 @@
   type: official-vendor
   category: browser-automation
   repo: Sucukdeluxe/tabgecko-mcp
-  url: https://github.com/Sucukdeluxe/tabgecko-mcp/blob/main/SKILL.md
   description: Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.
-  paid_api: false
+  paid_api: true
   capabilities: [anti-bot, browser-control, js-rendering, markdown-output, proxies]
   install: npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
   added: 2026-12-23

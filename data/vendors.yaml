@@ -192,7 +192,7 @@
   kind: Web data API
 - id: staticbox
   name: StaticBox
-  site: https://staticbox.co/?ref=github_skills
+  site: https://staticbox.co
   kind: Cloud browsers
 - id: tabgecko
   name: TabGecko
