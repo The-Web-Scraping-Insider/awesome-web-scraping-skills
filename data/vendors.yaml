@@ -190,3 +190,7 @@
   name: ScrapingRabbit
   site: https://scrapingrabbit.com
   kind: Web data API
+- id: staticbox
+  name: StaticBox
+  site: https://staticbox.co/?ref=github_skills
+  kind: Cloud browsers

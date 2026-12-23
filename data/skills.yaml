@@ -690,6 +690,19 @@
   skills_sh: scrapingrabbit/scrapingrabbit-skills/scrapingrabbit
   added: 2026-12-22
 
+- id: staticbox
+  name: staticbox
+  vendor: staticbox
+  type: official-vendor
+  category: browser-automation
+  repo: staticbox-co/staticbox
+  url: https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox
+  description: Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.
+  paid_api: true
+  capabilities: [browser-control, js-rendering]
+  install: npx skills add staticbox-co/staticbox --skill staticbox
+  added: 2026-12-22
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
