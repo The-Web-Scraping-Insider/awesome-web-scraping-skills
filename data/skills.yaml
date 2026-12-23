@@ -625,6 +625,18 @@
   skills_sh: guptaprakhariitr/citrel-skills/citrel-url-to-markdown
   added: 2026-12-19
 
+- id: handlehaul
+  name: handlehaul
+  vendor: handlehaul
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: handlehaul/handlehaul-skill
+  description: Fetches public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add handlehaul/handlehaul-skill
+  added: 2026-12-19
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------

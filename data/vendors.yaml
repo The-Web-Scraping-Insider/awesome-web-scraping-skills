@@ -170,3 +170,7 @@
   name: Citrel Reader
   site: https://reader.citrel.ai
   kind: URL to markdown API for agents
+- id: handlehaul
+  name: HandleHaul
+  site: https://handlehaul.com
+  kind: Social media data API
