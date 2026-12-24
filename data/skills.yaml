@@ -921,3 +921,33 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: webcrawl-crawl
+  name: webcrawl-crawl
+  vendor: webcrawl
+  type: official-tool
+  category: crawling-search
+  repo: brainfish-ai/webcrawl
+  url: https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl
+  catalog: true
+  description: Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.
+  paid_api: false
+  capabilities: [crawling, markdown-output, structured-extraction, search, open-source]
+  install: npx skills add brainfish-ai/webcrawl --skill webcrawl-crawl
+  skills_sh: brainfish-ai/webcrawl/webcrawl-crawl
+  added: 2026-12-25
+
+- id: webcrawl-web-search
+  name: webcrawl-web-search
+  vendor: webcrawl
+  type: official-tool
+  category: crawling-search
+  repo: brainfish-ai/webcrawl
+  url: https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search
+  catalog: true
+  description: Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.
+  paid_api: false
+  capabilities: [search, markdown-output, open-source]
+  install: npx skills add brainfish-ai/webcrawl --skill webcrawl-web-search
+  skills_sh: brainfish-ai/webcrawl/webcrawl-web-search
+  added: 2026-12-25
