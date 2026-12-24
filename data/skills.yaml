@@ -598,6 +598,20 @@
   skills_sh: yinnho/diting/diting
   added: 2026-12-17
 
+- id: privatebyte-web-scraping-api
+  name: web-scraping-api
+  vendor: privatebyte
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: privatebyte-com/skills
+  catalog: true
+  url: https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api
+  description: Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API, including a zero-signup trial key and keyless MCP mode.
+  paid_api: true
+  capabilities: [anti-bot, structured-extraction, search, markdown-output, sdk-guides]
+  install: npx skills add privatebyte-com/skills --skill web-scraping-api
+  added: 2026-12-24
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------

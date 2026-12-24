@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: privatebyte
+  name: PrivateByte
+  site: https://privatebyte.com/data
+  kind: Structured web data API and proxy infrastructure
