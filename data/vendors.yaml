@@ -38,6 +38,10 @@
   name: Diting
   site: https://diting.aginx.net
   kind: Open-source Rust + V8 web engine
+- id: feedmcp
+  name: FeedMCP
+  site: https://feedmcp.com
+  kind: Social data API
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev
