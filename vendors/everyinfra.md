@@ -7,7 +7,7 @@ Web data, search & CAPTCHA APIs · [https://everyinfra.com](https://everyinfra.c
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [everyinfra](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) | Scraping APIs & Unblockers | 2.2K | – | 34.2 |
+| [everyinfra](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) | Scraping APIs & Unblockers | 2.2K | – | 34.3 |
 
 - [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>⭐ 2.2K† · 🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
 

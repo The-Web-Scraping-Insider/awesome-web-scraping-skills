@@ -7,9 +7,9 @@ Browser automation CLI · [https://github.com/vercel-labs/agent-browser](https:/
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | Browser Automation | 56.7K | 2.2M | 97.0 |
+| [agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | Browser Automation | 56.8K | 2.2M | 97.0 |
 
-- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 56.7K (+348 this week) · ⬇ 2.2M · 🆓 Free · `Browser` · `JS`</sub>
+- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 56.8K (+338 this week) · ⬇ 2.2M · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install</summary>
 

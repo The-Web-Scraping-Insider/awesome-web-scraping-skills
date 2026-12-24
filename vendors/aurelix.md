@@ -7,7 +7,7 @@ Pre-built scrapers on Apify · [https://apify.com/aurelix](https://apify.com/aur
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [google-maps-leads, sports-odds-history, amazon-best-sellers and more](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.8 |
+| [google-maps-leads, sports-odds-history, amazon-best-sellers and more](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.7 |
 
 - [**google-maps-leads, sports-odds-history, amazon-best-sellers and more**](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) - 15 skills that pick the right Aurelix Actor on Apify for leads, jobs, e-commerce, ad libraries, public records, reviews, transcripts and sports odds, with exact inputs and per-result prices.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 

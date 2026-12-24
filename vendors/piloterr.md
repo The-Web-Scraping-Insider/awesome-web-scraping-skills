@@ -7,7 +7,7 @@ Scraping APIs · [https://www.piloterr.com](https://www.piloterr.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [piloterr-website-capture, piloterr-web-search and more](https://github.com/piloterr/skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.6 |
+| [piloterr-website-capture, piloterr-web-search and more](https://github.com/piloterr/skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.4 |
 
 - [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
 
