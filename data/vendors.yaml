@@ -162,3 +162,7 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: webcrawl
+  name: Webcrawl
+  site: https://webcrawl.app
+  kind: Open-source web search, scrape, map and crawl
