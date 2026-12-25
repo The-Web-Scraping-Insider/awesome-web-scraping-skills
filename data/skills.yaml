@@ -485,6 +485,17 @@
   capabilities: [structured-extraction, search]
   install: npx skills add ScrapeAtlas/social-media-agent-skills
   added: 2026-12-09
+- id: scrapersocial-social-media-api-skills
+  name: social-media-api, tiktok-api, instagram-api and more
+  vendor: scrapersocial
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: nikhonit/social-media-api-skills
+  description: Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add nikhonit/social-media-api-skills
+  added: 2026-12-25
 - id: everyinfra-agent-plugins
   name: everyinfra
   vendor: everyinfra
