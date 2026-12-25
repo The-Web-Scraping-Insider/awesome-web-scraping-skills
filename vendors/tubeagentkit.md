@@ -7,9 +7,9 @@ YouTube transcript & data API · [https://getyoutubetranscript.com](https://gety
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Platform-Specific | 42 | 39 | 35.8 |
+| [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | Platform-Specific | 43 | 41 | 36.0 |
 
-- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 42 · ⬇ 39 · 🔑 API key · `JSON` · `Search`</sub>
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 43 (+1 this week) · ⬇ 41 · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 

@@ -7,7 +7,7 @@ Web scraping API and crawler builder · [https://fetchx.ai](https://fetchx.ai)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [build-crawler](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) | Scraper Building & SDKs | 0 | – | 9.9 |
+| [build-crawler](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) | Scraper Building & SDKs | 0 | – | 9.8 |
 
 - [**build-crawler**](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) - Build a web crawler from the data the user wants, choosing the cheapest reliable route and checking results against values visible on the page.<br><sub>⭐ 0 · 🆓 Free · `Crawl` · `JSON`</sub>
 

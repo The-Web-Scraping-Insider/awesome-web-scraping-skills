@@ -7,7 +7,7 @@ Search engine results & scraping API · [https://www.searchapi.io](https://www.s
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [searchapi](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) | Crawling, Search & Extraction | 9 | – | 17.5 |
+| [searchapi](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) | Crawling, Search & Extraction | 9 | – | 17.4 |
 
 - [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>⭐ 9 · 🔑 API key · `Search` · `JSON` · `JS`</sub>
 
