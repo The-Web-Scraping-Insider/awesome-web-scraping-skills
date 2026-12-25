@@ -162,3 +162,39 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- id: plainprobe
+  name: Plainprobe
+  site: https://apify.com/plainprobe
+  kind: YouTube transcript scraper on Apify
+- id: citrel
+  name: Citrel Reader
+  site: https://reader.citrel.ai
+  kind: URL to markdown API for agents
+- id: handlehaul
+  name: HandleHaul
+  site: https://handlehaul.com
+  kind: Social media data API
+- id: dosaygo
+  name: DOSAYGO
+  site: https://gripui.com/docs
+  kind: Browser automation CLI & MCP server (paid license)
+- id: transcriptfetch
+  name: TranscriptFetch
+  site: https://transcriptfetch.com
+  kind: YouTube, TikTok and Instagram transcript API
+- id: asoapi
+  name: ASOAPI
+  site: https://asoapi.dev
+  kind: App Store & Google Play intelligence API
+- id: scrapingrabbit
+  name: ScrapingRabbit
+  site: https://scrapingrabbit.com
+  kind: Web data API
+- id: staticbox
+  name: StaticBox
+  site: https://staticbox.co
+  kind: Cloud browsers
+- id: tabgecko
+  name: TabGecko
+  site: https://tabgecko.com
+  kind: Anti-detect browser with MCP & RPA

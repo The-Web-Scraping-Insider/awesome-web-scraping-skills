@@ -576,13 +576,13 @@
   vendor: samedaydesk
   type: official-vendor
   category: crawling-search
-  repo: epistemedeus/x402-url-extractor
+  repo: epistemedeus/x402-data-gateway-skills
   catalog: true
-  url: https://github.com/epistemedeus/x402-url-extractor/tree/master/plugins/samedaydesk-extract/skills/web-extract
-  description: Read one to five public HTTPS pages per request as structured JSON through the pay-per-call SameDayDesk API.
+  url: https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract
+  description: Read public HTTPS pages as Markdown or structured JSON through the pay-per-call SameDayDesk API, with a small daily free allowance.
   paid_api: true
-  capabilities: [structured-extraction]
-  install: npx skills add epistemedeus/x402-url-extractor --skill web-extract
+  capabilities: [structured-extraction, markdown-output]
+  install: npx skills add epistemedeus/x402-data-gateway-skills --skill web-extract
   added: 2026-12-11
 - id: diting-official
   name: diting
@@ -597,6 +597,137 @@
   install: npx skills add yinnho/diting
   skills_sh: yinnho/diting/diting
   added: 2026-12-17
+
+- id: plainprobe-youtube-transcript
+  name: youtube-transcript
+  vendor: plainprobe
+  type: official-vendor
+  category: platform-specific
+  repo: Plainprobe/plainprobe-skills
+  url: https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript
+  description: Get transcripts of YouTube videos, playlists, channels or search results as clean text, timestamped segments and RAG-ready chunks through the Plainprobe Actor on Apify.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add Plainprobe/plainprobe-skills --skill youtube-transcript
+  added: 2026-12-18
+
+- id: citrel-url-to-markdown
+  name: citrel-url-to-markdown
+  vendor: citrel
+  type: official-vendor
+  category: crawling-search
+  repo: guptaprakhariitr/citrel-skills
+  url: https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown
+  description: Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.
+  paid_api: false
+  capabilities: [js-rendering, markdown-output]
+  install: npx skills add guptaprakhariitr/citrel-skills
+  skills_sh: guptaprakhariitr/citrel-skills/citrel-url-to-markdown
+  added: 2026-12-19
+
+- id: handlehaul
+  name: handlehaul
+  vendor: handlehaul
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: handlehaul/handlehaul-skill
+  url: https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul
+  description: Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add handlehaul/handlehaul-skill
+  added: 2026-12-19
+
+- id: gripui-skill
+  name: gripui-cli
+  vendor: dosaygo
+  type: official-vendor
+  category: browser-automation
+  repo: DO-SAY-GO/grip-plugin
+  url: https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui
+  description: Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.
+  paid_api: true
+  capabilities: [browser-control]
+  install: npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
+  added: 2026-12-13
+
+- id: transcriptfetch-youtube-transcript
+  name: youtube-transcript
+  vendor: transcriptfetch
+  type: official-vendor
+  category: platform-specific
+  repo: TranscriptFetch/youtube-transcript-skill
+  url: https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript
+  description: Get YouTube video transcripts with timestamps, with AI transcription when a video has no captions, and find videos by search, channel or playlist through the TranscriptFetch API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add TranscriptFetch/youtube-transcript-skill
+  added: 2026-12-19
+
+- id: asoapi-open-aso
+  name: open-aso
+  vendor: asoapi
+  type: official-vendor
+  category: platform-specific
+  repo: Weld00/open-aso
+  description: Fetch App Store and Google Play app details, reviews, charts and keyword data through ASOAPI for competitor and app store optimization research.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add Weld00/open-aso --skill open-aso
+  added: 2026-12-21
+
+- id: scrapingrabbit
+  name: scrapingrabbit
+  vendor: scrapingrabbit
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: scrapingrabbit/scrapingrabbit-skills
+  url: https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit
+  description: Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add scrapingrabbit/scrapingrabbit-skills
+  skills_sh: scrapingrabbit/scrapingrabbit-skills/scrapingrabbit
+  added: 2026-12-22
+
+- id: staticbox
+  name: staticbox
+  vendor: staticbox
+  type: official-vendor
+  category: browser-automation
+  repo: staticbox-co/staticbox
+  url: https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox
+  description: Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.
+  paid_api: true
+  capabilities: [browser-control, js-rendering]
+  install: npx skills add staticbox-co/staticbox --skill staticbox
+  added: 2026-12-22
+
+- id: suprsonic-watch-video
+  name: watch-video
+  vendor: suprsonic
+  type: official-vendor
+  category: platform-specific
+  repo: founden-bot/suprsonic-skills
+  url: https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video
+  description: Watch a public video (YouTube, Instagram, TikTok and others) from its link through the Suprsonic API, which returns timed still pictures and the spoken words, with nothing to install.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add founden-bot/suprsonic-skills --skill watch-video
+  skills_sh: founden-bot/suprsonic-skills/watch-video
+  added: 2026-12-22
+
+- id: tabgecko-browser
+  name: tabgecko-browser
+  vendor: tabgecko
+  type: official-vendor
+  category: browser-automation
+  repo: Sucukdeluxe/tabgecko-mcp
+  description: Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.
+  paid_api: true
+  capabilities: [anti-bot, browser-control, js-rendering, markdown-output, proxies]
+  install: npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
+  added: 2026-12-23
 
 # --------------------------------------------------------------------------
 # Community
