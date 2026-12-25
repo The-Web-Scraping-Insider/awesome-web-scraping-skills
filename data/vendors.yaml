@@ -102,6 +102,10 @@
   name: SearchApi
   site: https://www.searchapi.io
   kind: Search engine results & scraping API
+- id: staticbox
+  name: StaticBox
+  site: https://staticbox.co/?ref=github_skills
+  kind: Cloud browsers
 - id: steel
   name: Steel
   site: https://steel.dev
