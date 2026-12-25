@@ -70,6 +70,10 @@
   name: Piloterr
   site: https://www.piloterr.com
   kind: Scraping APIs
+- id: scrapersocial
+  name: ScraperSocial
+  site: https://scrapersocial.com
+  kind: Social media data API
 - id: scrapeatlas
   name: ScrapeAtlas
   site: https://scrapeatlas.com
