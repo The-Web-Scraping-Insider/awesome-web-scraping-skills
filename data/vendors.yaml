@@ -162,3 +162,8 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+
+- id: martllm
+  name: MartLLM
+  site: https://martllm.com
+  kind: Product page extraction API with 340+ image and video models
