@@ -7,11 +7,12 @@ Skills that help the agent write, deploy and maintain scraper code.
 
 ## Official
 
-- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) by [Apify](https://apify.com) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.6K (+9 this week) · ⬇ 11.4K · 🔑 API key · `SDK`</sub>
-- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) by [Firecrawl](https://firecrawl.dev) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 211 (+7 this week) · ⬇ 64.7K · 🔑 API key · `SDK` · `JS`</sub>
-- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) by [Apify](https://apify.com) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.6K (+9 this week) · 🔑 API key · `SDK`</sub>
+- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) by [Apify](https://apify.com) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.6K (+8 this week) · ⬇ 11.4K · 🔑 API key · `SDK`</sub>
+- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) by [Firecrawl](https://firecrawl.dev) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 211 (+6 this week) · ⬇ 64.7K · 🔑 API key · `SDK` · `JS`</sub>
+- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) by [Apify](https://apify.com) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.6K (+8 this week) · 🔑 API key · `SDK`</sub>
 - [**hasdata agent-skills**](https://hasdata.com/integrations/agent-skills) by [HasData](https://hasdata.com) - Teach the agent to write scrapers on top of HasData's APIs, so the generated code stays in your project.<br><sub>⭐ 15 · 🔑 API key · `SDK` · `Anti-bot`</sub>
 - [**build-crawler**](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) by [FetchX](https://fetchx.ai) - Build a web crawler from the data the user wants, choosing the cheapest reliable route and checking results against values visible on the page.<br><sub>⭐ 0 · 🆓 Free · `Crawl` · `JSON`</sub>
+- [**martllm-pick-model**](https://github.com/AL-Global-Org/martllm-claude-plugin/tree/main/plugins/martllm/skills/martllm-pick-model) by [MartLLM](https://martllm.com) - Find the cheapest model that fits a task, show what the request will cost, then make the picture, video, audio or chat answer.<br><sub>🔑 API key · `JSON` · `SDK`</sub>
 
 <details><summary>Install</summary>
 
@@ -21,6 +22,7 @@ npx skills add firecrawl/skills --skill firecrawl-build
 npx skills add apify/agent-skills --skill apify-actorization
 npx skills add hasdata/agent-skills
 npx skills add karthikbala/FetchX --skill build-crawler
+npx skills add AL-Global-Org/martllm-claude-plugin --skill martllm-pick-model
 ```
 
 </details>

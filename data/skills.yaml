@@ -921,3 +921,17 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: martllm-pick-model
+  name: martllm-pick-model
+  vendor: martllm
+  type: official-vendor
+  category: scraper-building
+  repo: AL-Global-Org/martllm-claude-plugin
+  catalog: true
+  url: https://github.com/AL-Global-Org/martllm-claude-plugin/tree/main/plugins/martllm/skills/martllm-pick-model
+  description: Find the cheapest model that fits a task, show what the request will cost, then make the picture, video, audio or chat answer.
+  paid_api: true
+  capabilities: [structured-extraction, sdk-guides]
+  install: npx skills add AL-Global-Org/martllm-claude-plugin --skill martllm-pick-model
+  added: 2026-12-26

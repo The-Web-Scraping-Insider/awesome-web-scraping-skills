@@ -162,3 +162,8 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+
+- id: martllm
+  name: MartLLM
+  site: https://martllm.com
+  kind: Marketplace API and MCP server for media models with per-call price quotes
