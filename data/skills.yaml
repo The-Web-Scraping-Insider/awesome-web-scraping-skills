@@ -213,6 +213,18 @@
   install: npx skills add shivanshmehendiratta/groundsocial-skills
   added: 2026-12-04
 
+- id: feedmcp-skills
+  name: social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp
+  vendor: feedmcp
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FeedMCP/skills
+  description: Read public posts, comments, video transcripts and ad libraries from social platforms through the FeedMCP API or MCP server, with a spending cap on each call.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add FeedMCP/skills
+  added: 2026-12-24
+
 - id: zyte-webscraping-skills
   name: fetcher, parser, scrapy and more
   vendor: zyte
