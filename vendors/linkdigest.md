@@ -7,7 +7,7 @@ Social post and video to text API · [https://linkdigest.dev](https://linkdigest
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) | Platform-Specific | 6 | – | 17.5 |
+| [xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) | Platform-Specific | 6 | – | 17.4 |
 
 - [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
 
