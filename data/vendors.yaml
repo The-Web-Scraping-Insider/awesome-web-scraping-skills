@@ -162,3 +162,4 @@
   name: FetchX
   site: https://fetchx.ai
   kind: Web scraping API and crawler builder
+- {id: mpdata, name: MPData, site: https://mpdata.dev, kind: "Ozon and Wildberries marketplace data API"}
