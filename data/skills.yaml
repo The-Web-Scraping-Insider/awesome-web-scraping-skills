@@ -921,3 +921,15 @@
   install: npx skills add karthikbala/FetchX --skill build-crawler
   skills_sh: karthikbala/fetchx/build-crawler
   added: 2026-12-21
+
+- id: mpdata-ozon-wildberries
+  name: ozon-wildberries-skills
+  vendor: mpdata
+  type: official-vendor
+  category: platform-specific
+  repo: mpdata-dev/ozon-wildberries-skills
+  description: Look up prices, search positions and review complaints for products on the Ozon and Wildberries marketplaces.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add mpdata-dev/ozon-wildberries-skills
+  added: 2026-12-29
