@@ -102,6 +102,10 @@
   name: SearchApi
   site: https://www.searchapi.io
   kind: Search engine results & scraping API
+- id: spideydata
+  name: SpideyData
+  site: https://kieapi.com
+  kind: SERP, SEO & web data APIs
 - id: steel
   name: Steel
   site: https://steel.dev
