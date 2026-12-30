@@ -142,6 +142,10 @@
   name: LinkDigest
   site: https://linkdigest.dev
   kind: Social post and video to text API
+- id: plainprobe
+  name: Plainprobe
+  site: https://apify.com/plainprobe
+  kind: YouTube transcript scraper on Apify
 - id: aurelix
   name: Aurelix
   site: https://apify.com/aurelix
@@ -150,7 +154,3 @@
   name: TubeAgentKit
   site: https://getyoutubetranscript.com
   kind: YouTube transcript & data API
-- id: plainprobe
-  name: Plainprobe
-  site: https://apify.com/plainprobe
-  kind: YouTube transcript scraper on Apify
