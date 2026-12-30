@@ -14,6 +14,10 @@
   name: Arcmira
   site: https://arcmira.com
   kind: YouTube transcript search and monitoring API
+- id: biomee
+  name: Biomee
+  site: https://apify.com/biomee
+  kind: Pure-HTTP B2B data Actors & MCP workflows on Apify
 - id: bright-data
   name: Bright Data
   site: https://brightdata.com
