@@ -1319,3 +1319,14 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+- id: fetchgrid-agent-skills
+  name: fetchgrid
+  vendor: fetchgrid
+  type: official-vendor
+  category: scraping-apis
+  repo: fetchgrid/fetchgrid-agent-skills
+  description: Extract structured public JSON data from Instagram, LinkedIn, Facebook, and Meta Ad Library without managing cookies or proxies.
+  paid_api: true
+  capabilities: [anti-bot, structured-extraction]
+  install: npx skills add fetchgrid/fetchgrid-agent-skills
+  added: 2026-12-31
