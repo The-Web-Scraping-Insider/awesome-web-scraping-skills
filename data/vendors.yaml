@@ -270,3 +270,7 @@
   name: Wayfern
   site: https://wayfern.com
   kind: Hosted browser & scraping API
+- id: socialgrid
+  name: SocialGrid API
+  site: https://socialgridapi.social
+  kind: Public social media and ad library REST data API
