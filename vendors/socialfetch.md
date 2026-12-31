@@ -7,7 +7,7 @@ Social media data API and hosted MCP server · [https://www.socialfetch.dev](htt
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [socialfetch, social-research, reddit-research, youtube-transcripts and more](https://github.com/social-freak-ltd/skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 8.1 |
+| [socialfetch, social-research, reddit-research, youtube-transcripts and more](https://github.com/social-freak-ltd/skills/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 8.0 |
 
 - [**socialfetch, social-research, reddit-research, youtube-transcripts and more**](https://github.com/social-freak-ltd/skills/tree/main/skills) - Research public profiles, posts, comments, ad libraries and video transcripts across Reddit, YouTube, TikTok, Instagram, X and LinkedIn via the Social Fetch REST API or hosted MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search` · `SDK`</sub>
 

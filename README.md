@@ -7,7 +7,7 @@
 
 **A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**
 
-![Skills](https://img.shields.io/badge/skills-96-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-66-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-28-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--30-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
+![Skills](https://img.shields.io/badge/skills-96-2563eb) ![Vendors](https://img.shields.io/badge/official%20vendors-66-16a34a) ![Free](https://img.shields.io/badge/free%20%2F%20open%20source-28-f59e0b) ![Updated](https://img.shields.io/badge/updated-2026--12--31-6b7280) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills/blob/main/CONTRIBUTING.md)
 
 <sub>Stats refreshed daily · Ranked by GitHub stars + installs · Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a></sub>
 
@@ -44,16 +44,16 @@ Ranked by score (stars, installs and recent activity; see [how the ranking works
 
 | # | Skill | Publisher | Type | ⭐ Stars | ⬇ Installs | Score |
 |---:|---|---|---|---:|---:|---:|
-| 1 | [agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | Vercel Labs | Official | 57.1K | 2.3M | 96.9 |
-| 2 | [playwright-cli](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) | Microsoft | Official | 16.3K | 253.9K | 85.3 |
-| 3 | [scrapling-official](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) | Scrapling | Official | 111.1K | 9K | 82.2 |
-| 4 | [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Firecrawl | Official | 728 | 85.8K | 70.2 |
-| 5 | [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Firecrawl | Official | 728 | 82.6K | 70.1 |
-| 6 | [apify-ultimate-scraper](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) | Apify | Official | 2.6K | 18K | 68.0 |
-| 7 | [browser, fetch, functions and more](https://github.com/browserbase/skills/tree/main/skills) | Browserbase | Official | 3.8K | 6.3K | 67.2 |
-| 8 | [apify-actor-development](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) | Apify | Official | 2.6K | 11.4K | 66.6 |
-| 9 | [tavily-search](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) | Tavily | Official | 504 | 45.5K | 65.2 |
-| 10 | [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Firecrawl | Official | 220 | 64.9K | 64.6 |
+| 1 | [agent-browser](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) | Vercel Labs | Official | 57.1K | 2.3M | 97.0 |
+| 2 | [playwright-cli](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) | Microsoft | Official | 16.3K | 254.5K | 85.2 |
+| 3 | [scrapling-official](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) | Scrapling | Official | 111.2K | 9K | 82.1 |
+| 4 | [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Firecrawl | Official | 729 | 85.8K | 70.2 |
+| 5 | [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Firecrawl | Official | 729 | 82.6K | 70.1 |
+| 6 | [apify-ultimate-scraper](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) | Apify | Official | 2.6K | 18.1K | 67.9 |
+| 7 | [browser, fetch, functions and more](https://github.com/browserbase/skills/tree/main/skills) | Browserbase | Official | 3.8K | 6.3K | 67.1 |
+| 8 | [apify-actor-development](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) | Apify | Official | 2.6K | 11.4K | 66.5 |
+| 9 | [tavily-search](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) | Tavily | Official | 504 | 45.7K | 65.1 |
+| 10 | [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Firecrawl | Official | 222 | 64.9K | 64.6 |
 
 <sub>† Stars belong to a multi-purpose collection repo, so they count for less in the score.</sub>
 
@@ -78,7 +78,7 @@ Skills published by the company or project behind the tool. Vendors are ordered 
 
 <sub>Browser automation CLI · [github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · [all Vercel Labs skills](vendors/vercel.md)</sub>
 
-- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 57.1K (+345 this week) · ⬇ 2.3M · 🆓 Free · `Browser` · `JS`</sub>
+- [**agent-browser**](https://github.com/vercel-labs/agent-browser/tree/main/skills/agent-browser) - Fast Rust CLI for browser automation over CDP, using accessibility-tree refs. Includes derive-client, which turns recorded traffic into an API client.<br><sub>⭐ 57.1K (+369 this week) · ⬇ 2.3M · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install</summary>
 
@@ -92,7 +92,7 @@ npx skills add vercel-labs/agent-browser
 
 <sub>Browser automation framework · [playwright.dev](https://playwright.dev) · [all Microsoft skills](vendors/microsoft.md)</sub>
 
-- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 16.3K (+124 this week) · ⬇ 253.9K · 🆓 Free · `Browser` · `JS`</sub>
+- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 16.3K (+118 this week) · ⬇ 254.5K · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install</summary>
 
@@ -106,7 +106,7 @@ npx skills add microsoft/playwright-cli --skill playwright-cli
 
 <sub>Open-source scraping library · [github.com/D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) · [all Scrapling skills](vendors/scrapling.md)</sub>
 
-- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 111.1K (+740 this week) · ⬇ 9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
+- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 111.2K (+741 this week) · ⬇ 9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
 
 <details><summary>Install</summary>
 
@@ -120,9 +120,9 @@ npx skills add d4vinci/scrapling --skill scrapling-official
 
 <sub>Scraping & crawling API · [firecrawl.dev](https://firecrawl.dev) · [all Firecrawl skills](vendors/firecrawl.md)</sub>
 
-- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 728 (+13 this week) · ⬇ 85.8K · 🔑 API key · `JS` · `Markdown`</sub>
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 728 (+13 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
-- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 220 (+10 this week) · ⬇ 64.9K · 🔑 API key · `SDK` · `JS`</sub>
+- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 729 (+9 this week) · ⬇ 85.8K · 🔑 API key · `JS` · `Markdown`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 729 (+9 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 222 (+11 this week) · ⬇ 64.9K · 🔑 API key · `SDK` · `JS`</sub>
 
 <details><summary>Install</summary>
 
@@ -137,10 +137,10 @@ npx skills add firecrawl/skills --skill firecrawl-build
 
 <sub>Scraping platform & Actor marketplace · [apify.com](https://apify.com) · [all Apify skills](vendors/apify.md)</sub>
 
-- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.6K (+11 this week) · ⬇ 18K · 🔑 API key · `JSON` · `Anti-bot`</sub>
-- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.6K (+11 this week) · ⬇ 11.4K · 🔑 API key · `SDK`</sub>
-- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.6K (+11 this week) · 🔑 API key · `SDK`</sub>
-- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 324 (+2 this week) · 🔑 API key · `JSON`</sub>
+- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.6K (+9 this week) · ⬇ 18.1K · 🔑 API key · `JSON` · `Anti-bot`</sub>
+- [**apify-actor-development**](https://github.com/apify/agent-skills/tree/main/skills/apify-actor-development) - Build, debug and deploy Apify Actors in JavaScript, TypeScript or Python, including input and output schemas.<br><sub>⭐ 2.6K (+9 this week) · ⬇ 11.4K · 🔑 API key · `SDK`</sub>
+- [**apify-actorization**](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) - Convert existing scraper code into an Apify Actor.<br><sub>⭐ 2.6K (+9 this week) · 🔑 API key · `SDK`</sub>
+- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 325 (+3 this week) · 🔑 API key · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -171,7 +171,7 @@ npx skills add browserbase/skills
 
 <sub>Search & extraction API · [tavily.com](https://tavily.com) · [all Tavily skills](vendors/tavily.md)</sub>
 
-- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 504 · ⬇ 45.5K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
+- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 504 · ⬇ 45.7K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
@@ -185,9 +185,9 @@ npx skills add tavily-ai/skills --skill tavily-search
 
 <sub>Proxies, unblocker & scraping APIs · [brightdata.com](https://brightdata.com) · [all Bright Data skills](vendors/bright-data.md)</sub>
 
-- [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 276 (+1 this week) · ⬇ 11.5K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
-- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.1K · 🔑 API key · `Search` · `JSON`</sub>
-- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 276 (+1 this week) · ⬇ 571 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
+- [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 276 (+1 this week) · ⬇ 11.6K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
+- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.2K · 🔑 API key · `Search` · `JSON`</sub>
+- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 276 (+1 this week) · ⬇ 670 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
 - [**browser**](https://github.com/brightdata/skills/tree/main/skills/browser) - Move Playwright, Puppeteer or Selenium scripts that get blocked locally onto Bright Data's cloud Browser API over CDP.<br><sub>⭐ 276 (+1 this week) · 🔑 API key · `Browser` · `Anti-bot` · `Proxies`</sub>
 
 <details><summary>Install</summary>
@@ -205,7 +205,7 @@ npx skills add brightdata/skills --skill browser
 
 <sub>Web search, fetch & web agent API · [www.tinyfish.ai](https://www.tinyfish.ai) · [all TinyFish skills](vendors/tinyfish.md)</sub>
 
-- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† (+1 this week) · ⬇ 4.1K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
+- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† (+2 this week) · ⬇ 4.1K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -219,7 +219,7 @@ npx skills add github.com/tinyfish-io/tinyfish-cookbook --skill use-tinyfish
 
 <sub>Open-source tool for calling websites as JSON APIs · [github.com/goodnight000/api-anything](https://github.com/goodnight000/api-anything) · [all API Anything skills](vendors/api-anything.md)</sub>
 
-- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.8K (+153 this week) · ⬇ 148 · 🆓 Free · `JSON`</sub>
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.8K (+161 this week) · ⬇ 151 · 🆓 Free · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -233,7 +233,7 @@ npx skills add goodnight000/api-anything
 
 <sub>Open-source browser agent · [browser-use.com](https://browser-use.com) · [all Browser Use skills](vendors/browser-use.md)</sub>
 
-- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 124.7K (+510 this week) · 🆓 Free · `Browser`</sub>
+- [**browser-use skills**](https://docs.browser-use.com/open-source/examples/skills/overview) - Skill bundles that teach coding agents to use the Browser Use agent framework.<br><sub>⭐ 124.7K (+496 this week) · 🆓 Free · `Browser`</sub>
 
 <details><summary>Install</summary>
 
@@ -247,7 +247,7 @@ npx skills add https://github.com/browser-use/browser-use
 
 <sub>Scraping & crawling API · [github.com/xcrawl-api](https://github.com/xcrawl-api) · [all XCrawl skills](vendors/xcrawl.md)</sub>
 
-- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 443 · ⬇ 252 · 🔑 API key · `Crawl` · `JSON`</sub>
+- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 442 · ⬇ 252 · 🔑 API key · `Crawl` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -261,7 +261,7 @@ npx skills add xcrawl-api/xcrawl-skills
 
 <sub>Cloud browsers · [steel.dev](https://steel.dev) · [all Steel skills](vendors/steel.md)</sub>
 
-- [**steel-browser, steel-developer and more**](https://github.com/steel-dev/skills) - Live cloud browser sessions for scraping, clicking, filling forms, screenshots and PDFs, plus build and debugging skills.<br><sub>⭐ 6 · ⬇ 1.1K · 🔑 API key · `Browser` · `JS`</sub>
+- [**steel-browser, steel-developer and more**](https://github.com/steel-dev/skills) - Live cloud browser sessions for scraping, clicking, filling forms, screenshots and PDFs, plus build and debugging skills.<br><sub>⭐ 6 · ⬇ 1.2K · 🔑 API key · `Browser` · `JS`</sub>
 
 <details><summary>Install</summary>
 
@@ -275,7 +275,7 @@ npx skills add steel-dev/skills
 
 <sub>Scraping API · [scrapfly.io](https://scrapfly.io) · [all Scrapfly skills](vendors/scrapfly.md)</sub>
 
-- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 7 (+1 this week) · ⬇ 447 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
+- [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 7 (+1 this week) · ⬇ 451 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 7 (+1 this week) · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
 
 <details><summary>Install</summary>
@@ -291,7 +291,7 @@ npx skills add scrapfly/skills
 
 <sub>YouTube transcript & data API · [getyoutubetranscript.com](https://getyoutubetranscript.com) · [all TubeAgentKit skills](vendors/tubeagentkit.md)</sub>
 
-- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 44 (+2 this week) · ⬇ 42 · 🔑 API key · `JSON` · `Search`</sub>
+- [**youtube-transcript**](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) - Get YouTube video transcripts, search YouTube, and pull channel uploads, playlists, video details and comments through the GetYouTubeTranscript API.<br><sub>⭐ 44 (+2 this week) · ⬇ 45 · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -305,7 +305,7 @@ npx skills add tubeagentkit/youtube-transcript-skills --skill youtube-transcript
 
 <sub>Web data, search & CAPTCHA APIs · [everyinfra.com](https://everyinfra.com) · [all EveryInfra skills](vendors/everyinfra.md)</sub>
 
-- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>⭐ 2.5K† (+339 this week) · 🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
+- [**everyinfra**](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) - Get structured public data from social and e-commerce platforms, search the web and solve CAPTCHAs through the hosted EveryInfra MCP server.<br><sub>⭐ 2.6K† (+354 this week) · 🔑 API key · `Anti-bot` · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -320,7 +320,7 @@ npx skills add everyinfra/everyinfra-agent-plugins --skill everyinfra
 <sub>Proxies, unblocker & scraping APIs · [oxylabs.io](https://oxylabs.io) · [all Oxylabs skills](vendors/oxylabs.md)</sub>
 
 - [**proxies, web-unblocker, web-scraper-api, agent-browser and more**](https://github.com/oxylabs/agent-skills/tree/main/skills) - Generate correct proxy connection strings and geo-targeting, use Web Unblocker and the Web Scraper API, and drive remote browsers over CDP.<br><sub>⭐ 868 (+2 this week) · 🔑 API key · `Proxies` · `Anti-bot` · `Browser`</sub>
-- [**Web Scraper API skills**](https://github.com/oxylabs/web-api-skills/tree/main/skills) - Skills for the Oxylabs Web Scraper API, wired to its MCP server when installed as a Claude Code plugin.<br><sub>⭐ 24 (+1 this week) · 🔑 API key · `Anti-bot` · `JSON`</sub>
+- [**Web Scraper API skills**](https://github.com/oxylabs/web-api-skills/tree/main/skills) - Skills for the Oxylabs Web Scraper API, wired to its MCP server when installed as a Claude Code plugin.<br><sub>⭐ 26 (+3 this week) · 🔑 API key · `Anti-bot` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -349,7 +349,7 @@ npx skills add oxylabs/web-api-skills
 
 <sub>Social media data API · [scrapeatlas.com](https://scrapeatlas.com) · [all ScrapeAtlas skills](vendors/scrapeatlas.md)</sub>
 
-- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 150 (+23 this week) · 🔑 API key · `JSON` · `Search`</sub>
+- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 151 (+23 this week) · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -363,7 +363,7 @@ npx skills add ScrapeAtlas/social-media-agent-skills
 
 <sub>Open-source Rust + V8 web engine · [diting.aginx.net](https://diting.aginx.net) · [all Diting skills](vendors/diting.md)</sub>
 
-- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 30 (+4 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 31 (+4 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
 
 <details><summary>Install</summary>
 
@@ -377,7 +377,7 @@ npx skills add yinnho/diting
 
 <sub>Search & fetch API for AI agents · [keenable.ai](https://keenable.ai) · [all Keenable skills](vendors/keenable.md)</sub>
 
-- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+3 this week) · ⬇ 5 · 🆓 Free · `Search` · `Markdown`</sub>
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+2 this week) · ⬇ 7 · 🆓 Free · `Search` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
@@ -477,7 +477,7 @@ npx skills add bowmark-ai/skill --skill bowmark
 
 <sub>Social post and video to text API · [linkdigest.dev](https://linkdigest.dev) · [all LinkDigest skills](vendors/linkdigest.md)</sub>
 
-- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 7 (+2 this week) · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
+- [**xiaohongshu-note-to-text, douyin-video-to-text, bilibili-video-to-text**](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills) - Read a Xiaohongshu, Douyin, Bilibili, Kuaishou or Weibo link as text, with the speech transcribed and the text in images and on screen read, through the credit-based LinkDigest API.<br><sub>⭐ 6 (+1 this week) · 🔑 API key · `JSON` · `Markdown` · `Search`</sub>
 
 <details><summary>Install</summary>
 
@@ -501,6 +501,20 @@ npx skills add searchapi/agent-skills
 
 </details>
 
+### StaticBox
+
+<sub>Cloud browsers · [staticbox.co](https://staticbox.co) · [all StaticBox skills](vendors/staticbox.md)</sub>
+
+- [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add staticbox-co/staticbox --skill staticbox
+```
+
+</details>
+
 ### TranscriptFetch
 
 <sub>YouTube, TikTok and Instagram transcript API · [transcriptfetch.com](https://transcriptfetch.com) · [all TranscriptFetch skills](vendors/transcriptfetch.md)</sub>
@@ -515,16 +529,16 @@ npx skills add TranscriptFetch/youtube-transcript-skill
 
 </details>
 
-### StaticBox
+### ScrapingRabbit
 
-<sub>Cloud browsers · [staticbox.co](https://staticbox.co) · [all StaticBox skills](vendors/staticbox.md)</sub>
+<sub>Web data API · [scrapingrabbit.com](https://scrapingrabbit.com) · [all ScrapingRabbit skills](vendors/scrapingrabbit.md)</sub>
 
-- [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS`</sub>
+- [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>⭐ 0 · ⬇ 2 · 🔑 API key · `JSON` · `Search`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
-npx skills add staticbox-co/staticbox --skill staticbox
+npx skills add scrapingrabbit/scrapingrabbit-skills
 ```
 
 </details>
@@ -543,20 +557,6 @@ npx skills add carabain-digital/apify-agent-skills
 
 </details>
 
-### InsightSocial
-
-<sub>Social media data API · [www.insightsocial.app](https://www.insightsocial.app) · [all InsightSocial skills](vendors/insightsocial.md)</sub>
-
-- [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>⭐ 1 · 🔑 API key · `JSON` · `Search`</sub>
-
-<details><summary>Install</summary>
-
-```bash
-npx skills add insightsocial/skills
-```
-
-</details>
-
 ### FieldGrid
 
 <sub>Public web data MCP server and REST API · [fieldgrid-mcp.pages.dev](https://fieldgrid-mcp.pages.dev) · [all FieldGrid skills](vendors/fieldgrid.md)</sub>
@@ -567,6 +567,20 @@ npx skills add insightsocial/skills
 
 ```bash
 npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
+```
+
+</details>
+
+### InsightSocial
+
+<sub>Social media data API · [www.insightsocial.app](https://www.insightsocial.app) · [all InsightSocial skills](vendors/insightsocial.md)</sub>
+
+- [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>⭐ 1 · 🔑 API key · `JSON` · `Search`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add insightsocial/skills
 ```
 
 </details>
@@ -601,20 +615,6 @@ npx skills add founden-bot/suprsonic-skills --skill watch-video
 
 </details>
 
-### AdsCrawl
-
-<sub>Cloud browsers and web data extraction API · [www.adscrawl.net](https://www.adscrawl.net) · [all AdsCrawl skills](vendors/adscrawl.md)</sub>
-
-- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
-
-<details><summary>Install</summary>
-
-```bash
-npx skills add AdsCrawl/skills
-```
-
-</details>
-
 ### FetchX
 
 <sub>Web scraping API and crawler builder · [fetchx.ai](https://fetchx.ai) · [all FetchX skills](vendors/fetchx.md)</sub>
@@ -629,16 +629,16 @@ npx skills add karthikbala/FetchX --skill build-crawler
 
 </details>
 
-### ScrapingRabbit
+### AdsCrawl
 
-<sub>Web data API · [scrapingrabbit.com](https://scrapingrabbit.com) · [all ScrapingRabbit skills](vendors/scrapingrabbit.md)</sub>
+<sub>Cloud browsers and web data extraction API · [www.adscrawl.net](https://www.adscrawl.net) · [all AdsCrawl skills](vendors/adscrawl.md)</sub>
 
-- [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>⭐ 0 · ⬇ 1 · 🔑 API key · `JSON` · `Search`</sub>
+- [**adscrawl-browser**](https://github.com/AdsCrawl/skills/tree/main/skills) - Read rendered pages, extract JSON, capture PNG screenshots, or automate temporary and saved AdsCrawl browsers through CDP.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS` · `JSON` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 
 ```bash
-npx skills add scrapingrabbit/scrapingrabbit-skills
+npx skills add AdsCrawl/skills
 ```
 
 </details>
@@ -681,6 +681,34 @@ npx skills add FuelMyAgent/local-business-leads
 
 ```bash
 npx skills add motherlodelab/magpie
+```
+
+</details>
+
+### Piloterr
+
+<sub>Scraping APIs · [www.piloterr.com](https://www.piloterr.com) · [all Piloterr skills](vendors/piloterr.md)</sub>
+
+- [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add piloterr/skills --all
+```
+
+</details>
+
+### Wayfern
+
+<sub>Hosted browser & scraping API · [wayfern.com](https://wayfern.com) · [all Wayfern skills](vendors/wayfern.md)</sub>
+
+- [**wayfern**](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) - Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search` · `Markdown`</sub>
+
+<details><summary>Install</summary>
+
+```bash
+npx skills add zhom/wayfern-mcp
 ```
 
 </details>
@@ -739,20 +767,6 @@ npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
 
 ```bash
 npx skills add upvotepulse/upvotepulse-mcp --skill reddit-thread-research
-```
-
-</details>
-
-### Wayfern
-
-<sub>Hosted browser & scraping API · [wayfern.com](https://wayfern.com) · [all Wayfern skills](vendors/wayfern.md)</sub>
-
-- [**wayfern**](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) - Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search` · `Markdown`</sub>
-
-<details><summary>Install</summary>
-
-```bash
-npx skills add zhom/wayfern-mcp
 ```
 
 </details>
@@ -879,20 +893,6 @@ npx skills add epistemedeus/x402-data-gateway-skills --skill web-extract
 
 ```bash
 npx skills add DO-SAY-GO/grip-plugin --skill gripui-cli
-```
-
-</details>
-
-### Piloterr
-
-<sub>Scraping APIs · [www.piloterr.com](https://www.piloterr.com) · [all Piloterr skills](vendors/piloterr.md)</sub>
-
-- [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
-
-<details><summary>Install</summary>
-
-```bash
-npx skills add piloterr/skills --all
 ```
 
 </details>
@@ -1029,12 +1029,12 @@ Skills written by independent developers, grouped by category and ordered by sco
 
 ### 🛡️ Scraping APIs & Unblockers
 
-- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 82.5K† (+384 this week) · 🔑 API key · `Anti-bot`</sub>
+- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 82.6K† (+399 this week) · 🔑 API key · `Anti-bot`</sub>
 
 ### 🌐 Browser Automation
 
-- [**playwright-skill**](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) by [@lackeyjb](https://github.com/lackeyjb) - Let Claude write and run Playwright scripts for browser automation, testing, screenshots and login flows.<br><sub>⭐ 3.4K (+12 this week) · 🆓 Free · `Browser` · `JS`</sub>
-- [**browserwing**](https://github.com/browserwing/browserwing/tree/main/skills/browserwing) by [@browserwing](https://github.com/browserwing) - Browser automation CLI with 78 built-in site scripts for turning pages into structured data, plus navigation, forms and screenshots.<br><sub>⭐ 1.4K (+1 this week) · 🆓 Free · `Browser` · `JSON`</sub>
+- [**playwright-skill**](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) by [@lackeyjb](https://github.com/lackeyjb) - Let Claude write and run Playwright scripts for browser automation, testing, screenshots and login flows.<br><sub>⭐ 3.4K (+14 this week) · 🆓 Free · `Browser` · `JS`</sub>
+- [**browserwing**](https://github.com/browserwing/browserwing/tree/main/skills/browserwing) by [@browserwing](https://github.com/browserwing) - Browser automation CLI with 78 built-in site scripts for turning pages into structured data, plus navigation, forms and screenshots.<br><sub>⭐ 1.4K · 🆓 Free · `Browser` · `JSON`</sub>
 - [**web-scraping**](https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/web-scraping) by [@DNYoussef](https://github.com/DNYoussef) - Read-only plan-read-transform extraction through Claude in Chrome.<br><sub>⭐ 34† · 🆓 Free · `Browser`</sub>
 
 ### 🕸️ Crawling, Search & Extraction
@@ -1049,17 +1049,17 @@ Skills written by independent developers, grouped by category and ordered by sco
 
 ### 📚 General Scraping Guides
 
-- [**web-scraper**](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/web-scraper) by [@sickn33](https://github.com/sickn33) - Multi-strategy scraper for tables, lists and prices, with pagination, monitoring and CSV/JSON export (instructions in Portuguese).<br><sub>⭐ 56K† (+1447 this week) · ⬇ 148 · 🆓 Free · `JSON`</sub>
-- [**web-scraping**](https://github.com/jamditis/claude-skills-journalism/tree/master/dev-toolkit/skills/web-scraping) by [@jamditis](https://github.com/jamditis) - Authorized scraping with fallback cascades for 403s, CAPTCHAs and blocks, plus social-media and yt-dlp extraction.<br><sub>⭐ 497† (+5 this week) · ⬇ 6.6K · 🆓 Free · `JS`</sub>
+- [**web-scraper**](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/web-scraper) by [@sickn33](https://github.com/sickn33) - Multi-strategy scraper for tables, lists and prices, with pagination, monitoring and CSV/JSON export (instructions in Portuguese).<br><sub>⭐ 56.1K† (+1276 this week) · ⬇ 148 · 🆓 Free · `JSON`</sub>
+- [**web-scraping**](https://github.com/jamditis/claude-skills-journalism/tree/master/dev-toolkit/skills/web-scraping) by [@jamditis](https://github.com/jamditis) - Authorized scraping with fallback cascades for 403s, CAPTCHAs and blocks, plus social-media and yt-dlp extraction.<br><sub>⭐ 497† (+4 this week) · ⬇ 6.6K · 🆓 Free · `JS`</sub>
 - [**web-scraping**](https://github.com/mindrally/skills/tree/main/web-scraping) by [@mindrally](https://github.com/mindrally) - A guide to Python scraping covering static, dynamic and large-scale extraction, with an ethics section.<br><sub>⭐ 340† (+2 this week) · ⬇ 4.6K · 🆓 Free</sub>
-- [**web-crawler**](https://github.com/starchild-ai-agent/official-skills/tree/main/web-crawler) by [@starchild-ai-agent](https://github.com/starchild-ai-agent) - Scrape web pages and social platforms (YouTube, TikTok, Instagram, LinkedIn, Chinese apps and Asian marketplaces) through Apify Actors, with a fallback for JavaScript-heavy pages.<br><sub>⭐ 34† · ⬇ 4K · 🔑 API key · `JS` · `JSON`</sub>
 - [**web-scraping-automation**](https://github.com/aAAaqwq/AGI-Super-Team/tree/main/skills/web-scraping-automation) by [@aAAaqwq](https://github.com/aAAaqwq) - Scrape websites and APIs and generate scraper scripts, covering anti-bot tactics and storage (instructions in Chinese).<br><sub>⭐ 130† · ⬇ 583 · 🆓 Free · `Anti-bot`</sub>
+- [**web-crawler**](https://github.com/starchild-ai-agent/official-skills/tree/main/web-crawler) by [@starchild-ai-agent](https://github.com/starchild-ai-agent) - Scrape web pages and social platforms (YouTube, TikTok, Instagram, LinkedIn, Chinese apps and Asian marketplaces) through Apify Actors, with a fallback for JavaScript-heavy pages.<br><sub>⭐ 34† · ⬇ 4K · 🔑 API key · `JS` · `JSON`</sub>
 - [**scrapy-web-scraping**](https://github.com/mindrally/skills/tree/main/scrapy-web-scraping) by [@mindrally](https://github.com/mindrally) - Build Scrapy spiders, extraction logic and item pipelines.<br><sub>⭐ 340† (+2 this week) · ⬇ 2.2K · 🆓 Free · `Crawl`</sub>
 
 ### 🎯 Platform-Specific
 
-- [**pp-scrape-creators**](https://github.com/mvanhorn/printing-press-library/tree/main/cli-skills/pp-scrape-creators) by [@mvanhorn](https://github.com/mvanhorn) - Query Scrape Creators endpoints across 28 social platforms, with a local store for cross-platform queries.<br><sub>⭐ 2.2K† (+11 this week) · ⬇ 594 · 🔑 API key · `JSON`</sub>
-- [**xiaohongshu-crawler, douyin-works-crawler, wechat-channels-crawler**](https://github.com/redfox-data/redfox-community/tree/main/skills) by [@redfox-data](https://github.com/redfox-data) - Crawl Xiaohongshu, Douyin and WeChat Channels content through the credit-based Redfox API (instructions in Chinese).<br><sub>⭐ 490† (+7 this week) · ⬇ 695 · 🔑 API key · `JSON`</sub>
+- [**pp-scrape-creators**](https://github.com/mvanhorn/printing-press-library/tree/main/cli-skills/pp-scrape-creators) by [@mvanhorn](https://github.com/mvanhorn) - Query Scrape Creators endpoints across 28 social platforms, with a local store for cross-platform queries.<br><sub>⭐ 2.2K† (+8 this week) · ⬇ 594 · 🔑 API key · `JSON`</sub>
+- [**xiaohongshu-crawler, douyin-works-crawler, wechat-channels-crawler**](https://github.com/redfox-data/redfox-community/tree/main/skills) by [@redfox-data](https://github.com/redfox-data) - Crawl Xiaohongshu, Douyin and WeChat Channels content through the credit-based Redfox API (instructions in Chinese).<br><sub>⭐ 493† (+9 this week) · ⬇ 695 · 🔑 API key · `JSON`</sub>
 - [**google-ai-mode-skill**](https://github.com/PleasePrompto/google-ai-mode-skill) by [@PleasePrompto](https://github.com/PleasePrompto) - Query Google AI Mode through a stealth browser and return the answer as markdown with source citations.<br><sub>⭐ 294 · 🆓 Free · `Search` · `Browser`</sub>
 
 ## Capability matrix
@@ -1082,8 +1082,8 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Firecrawl |  | ✅ |  |  |  |  |  |  |  |
 | [web-scraper](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/web-scraper) | @sickn33 |  |  |  |  | ✅ |  |  |  | ✅ |
 | [scrape](https://github.com/brightdata/skills/tree/main/skills/scrape) | Bright Data | ✅ |  |  | ✅ | ✅ |  |  |  |  |
-| [use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) | TinyFish |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | [search](https://github.com/brightdata/skills/tree/main/skills/search) | Bright Data |  |  |  |  | ✅ | ✅ |  |  |  |
+| [use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) | TinyFish |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  |
 | [api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) | API Anything |  |  |  |  | ✅ |  |  |  | ✅ |
 | [web-scraping](https://github.com/jamditis/claude-skills-journalism/tree/master/dev-toolkit/skills/web-scraping) | @jamditis |  | ✅ |  |  |  |  |  |  | ✅ |
 | [browser-use skills](https://docs.browser-use.com/open-source/examples/skills/overview) | Browser Use |  |  | ✅ |  |  |  |  |  | ✅ |
@@ -1091,20 +1091,20 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [fetch](https://github.com/brightdata/skills/tree/main/skills/fetch) | Bright Data | ✅ | ✅ |  |  |  |  |  | ✅ |  |
 | [xiaohongshu-crawler](https://github.com/redfox-data/redfox-community/tree/main/skills) | @redfox-data |  |  |  |  | ✅ |  |  |  |  |
 | [web-scraping](https://github.com/mindrally/skills/tree/main/web-scraping) | @mindrally |  |  |  |  |  |  |  |  | ✅ |
-| [web-crawler](https://github.com/starchild-ai-agent/official-skills/tree/main/web-crawler) | @starchild-ai-agent |  | ✅ |  |  | ✅ |  |  |  |  |
 | [web-scraping-automation](https://github.com/aAAaqwq/AGI-Super-Team/tree/main/skills/web-scraping-automation) | @aAAaqwq | ✅ |  |  |  |  |  |  |  | ✅ |
+| [web-crawler](https://github.com/starchild-ai-agent/official-skills/tree/main/web-crawler) | @starchild-ai-agent |  | ✅ |  |  | ✅ |  |  |  |  |
 | [scrapy-web-scraping](https://github.com/mindrally/skills/tree/main/scrapy-web-scraping) | @mindrally |  |  |  | ✅ |  |  |  |  | ✅ |
 | [xcrawl-scrape](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) | XCrawl |  |  |  | ✅ | ✅ |  |  |  |  |
 | [firecrawl-automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) | @ComposioHQ | ✅ |  |  |  |  |  |  |  |  |
-| [playwright-skill](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) | @lackeyjb |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [apify-actorization](https://github.com/apify/agent-skills/tree/main/skills/apify-actorization) | Apify |  |  |  |  |  |  |  |  |  |
+| [playwright-skill](https://github.com/lackeyjb/playwright-skill/tree/main/skills/playwright-skill) | @lackeyjb |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [steel-browser](https://github.com/steel-dev/skills) | Steel |  | ✅ | ✅ |  |  |  |  |  |  |
 | [scrapfly-scraper](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) | Scrapfly | ✅ | ✅ |  |  |  |  | ✅ |  |  |
 | [youtube-transcript](https://github.com/tubeagentkit/youtube-transcript-skills/tree/main/skills/youtube-transcript) | TubeAgentKit |  |  |  |  | ✅ | ✅ |  |  |  |
 | [everyinfra](https://github.com/everyinfra/everyinfra-agent-plugins/tree/main/plugins/everyinfra/skills/everyinfra) | EveryInfra | ✅ |  |  |  | ✅ | ✅ |  |  |  |
 | [proxies](https://github.com/oxylabs/agent-skills/tree/main/skills) | Oxylabs | ✅ |  | ✅ |  |  |  | ✅ |  |  |
-| [scraperapi-* (18 skills)](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) | ScraperAPI | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | [scrapling](https://github.com/tdimino/claude-code-minoan/tree/main/skills/research/scrapling) | @tdimino | ✅ | ✅ |  |  |  |  |  |  | ✅ |
+| [scraperapi-* (18 skills)](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) | ScraperAPI | ✅ |  |  | ✅ |  | ✅ |  |  |  |
 | [apify-ecommerce](https://github.com/apify/awesome-skills/tree/main/skills) | Apify |  |  |  |  | ✅ |  |  |  |  |
 | [browser](https://github.com/brightdata/skills/tree/main/skills/browser) | Bright Data | ✅ |  | ✅ |  |  |  | ✅ |  |  |
 | [outlier-post-finder](https://github.com/ScrapeAtlas/social-media-agent-skills) | ScrapeAtlas |  |  |  |  | ✅ | ✅ |  |  |  |
@@ -1126,27 +1126,28 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [crawl4ai](https://github.com/brettdavies/crawl4ai-skill) | @brettdavies |  | ✅ |  | ✅ | ✅ |  |  |  | ✅ |
 | [youtube-transcript](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) | TranscriptFetch |  |  |  |  | ✅ | ✅ |  |  |  |
 | [staticbox](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) | StaticBox |  | ✅ | ✅ |  |  |  |  |  |  |
+| [scrapingrabbit](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) | ScrapingRabbit |  |  |  |  | ✅ | ✅ |  |  |  |
 | [web-scraper](https://github.com/igosuki/claude-skills/tree/main/web-scraper) | @igosuki |  |  |  | ✅ |  |  |  |  | ✅ |
 | [thumbtack-reviews](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) | Carabain Digital |  |  |  |  | ✅ |  |  |  |  |
-| [insightsocial](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) | InsightSocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [suprsonic-web-data](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/suprsonic-web-data) | Suprsonic | ✅ | ✅ |  |  | ✅ | ✅ |  | ✅ |  |
 | [watch-video](https://github.com/founden-bot/suprsonic-skills/tree/main/skills/watch-video) | Suprsonic |  |  |  |  | ✅ |  |  |  |  |
 | [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) | FieldGrid |  |  |  |  | ✅ | ✅ |  |  | ✅ |
 | [url-to-markdown](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) | ReplyNodes |  |  |  |  |  |  |  | ✅ | ✅ |
-| [adscrawl-browser](https://github.com/AdsCrawl/skills/tree/main/skills) | AdsCrawl |  | ✅ | ✅ |  | ✅ |  |  | ✅ |  |
+| [insightsocial](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) | InsightSocial |  |  |  |  | ✅ | ✅ |  |  |  |
 | [build-crawler](https://github.com/karthikbala/FetchX/tree/main/plugins/fetchx-studio-direct/skills/build-crawler) | FetchX |  |  |  | ✅ | ✅ |  |  |  | ✅ |
-| [scrapingrabbit](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) | ScrapingRabbit |  |  |  |  | ✅ | ✅ |  |  |  |
+| [adscrawl-browser](https://github.com/AdsCrawl/skills/tree/main/skills) | AdsCrawl |  | ✅ | ✅ |  | ✅ |  |  | ✅ |  |
 | [google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill) | @PleasePrompto |  |  | ✅ |  |  | ✅ |  |  | ✅ |
 | [social-media-api](https://github.com/nikhonit/social-media-api-skills) | ScraperSocial |  |  |  |  | ✅ |  |  |  |  |
+| [piloterr-website-capture](https://github.com/piloterr/skills/tree/main/skills) | Piloterr | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | [find-business-leads](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) | FuelMyAgent |  |  |  |  | ✅ |  |  |  |  |
 | [magpie](https://github.com/motherlodelab/magpie/tree/master/skill) | Magpie | ✅ |  |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| [wayfern](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) | Wayfern | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  |
 | [scrape-web-page](https://github.com/ping-network/web-scraping-skills/tree/main/skills) | Ping Network |  | ✅ |  |  | ✅ |  |  | ✅ | ✅ |
 | [residential-proxy-setup](https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup) | Ping Network |  |  |  |  |  |  | ✅ |  |  |
 | [citrel-url-to-markdown](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) | Citrel Reader |  | ✅ |  |  |  |  |  | ✅ | ✅ |
 | [x-timeline-search](https://github.com/xfeedapi/xfeedapi-mcp/tree/main/skills/x-timeline-search) | XFeedAPI |  |  |  |  | ✅ | ✅ |  |  |  |
 | [tabgecko-browser](https://github.com/Sucukdeluxe/tabgecko-mcp) | TabGecko | ✅ | ✅ | ✅ |  |  |  | ✅ | ✅ |  |
 | [reddit-thread-research](https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research) | UpvotePulse |  |  |  |  | ✅ | ✅ |  |  |  |
-| [wayfern](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) | Wayfern | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  |
 | [web-scraping-api](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) | PrivateByte |  |  |  |  | ✅ | ✅ |  | ✅ |  |
 | [handlehaul](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) | HandleHaul |  |  |  |  | ✅ | ✅ |  |  |  |
 | [proxy-monster](https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster) | proxy.monster |  |  |  |  |  |  | ✅ |  |  |
@@ -1154,7 +1155,6 @@ What each skill can do, as described in its `SKILL.md` or the vendor's docs.
 | [youtube-transcript](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) | Plainprobe |  |  |  |  | ✅ |  |  |  |  |
 | [web-extract](https://github.com/epistemedeus/x402-data-gateway-skills/tree/main/skills/web-extract) | SameDayDesk |  |  |  |  | ✅ |  |  | ✅ |  |
 | [google-maps-leads](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) | Aurelix |  |  |  |  | ✅ |  |  |  |  |
-| [piloterr-website-capture](https://github.com/piloterr/skills/tree/main/skills) | Piloterr | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | [gripui-cli](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) | DOSAYGO |  |  | ✅ |  |  |  |  |  |  |
 | [web-scraping](https://github.com/DNYoussef/context-cascade/tree/main/skills/tooling/web-scraping) | @DNYoussef |  |  | ✅ |  |  |  |  |  | ✅ |
 | [socialfetch](https://github.com/social-freak-ltd/skills/tree/main/skills) | Social Fetch |  |  |  |  | ✅ | ✅ |  |  |  |
@@ -1219,7 +1219,7 @@ If your project is on this list, show it off in your README:
 
 Each skill gets a score from 0 to 100: **45% GitHub stars** (log-scaled), **45% installs** from skills.sh (log-scaled) and **10% recent activity** (commits in the last 90 days). Stars of multi-purpose collection repos count for a quarter. Inclusion is editorial; ranking is automatic and identical for every vendor. Full details: [METHODOLOGY.md](METHODOLOGY.md).
 
-<div align="center"><sub>Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a> · Supported by <a href="https://scrapeops.io/?utm_source=awesome-web-scraping-skills&utm_medium=github">ScrapeOps</a> · Stats last refreshed 2026-12-30</sub></div>
+<div align="center"><sub>Curated by <a href="https://www.reddit.com/r/WebScrapingInsider/">The Web Scraping Insider</a> · Supported by <a href="https://scrapeops.io/?utm_source=awesome-web-scraping-skills&utm_medium=github">ScrapeOps</a> · Stats last refreshed 2026-12-31</sub></div>
 
 <!-- ORG-FOOTER:START - generated from shared/org.yml (canonical copy in The-Web-Scraping-Insider/.github); don't edit here -->
 

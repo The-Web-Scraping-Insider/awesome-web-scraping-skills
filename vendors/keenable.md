@@ -7,9 +7,9 @@ Search & fetch API for AI agents · [https://keenable.ai](https://keenable.ai)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [keenable, keenable-search, keenable-fetch and more](https://github.com/keenableai/keenable-cli/tree/main/skills) | Crawling, Search & Extraction | 15 | 5 | 26.1 |
+| [keenable, keenable-search, keenable-fetch and more](https://github.com/keenableai/keenable-cli/tree/main/skills) | Crawling, Search & Extraction | 15 | 7 | 27.0 |
 
-- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+3 this week) · ⬇ 5 · 🆓 Free · `Search` · `Markdown`</sub>
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+2 this week) · ⬇ 7 · 🆓 Free · `Search` · `Markdown`</sub>
 
 <details><summary>Install</summary>
 

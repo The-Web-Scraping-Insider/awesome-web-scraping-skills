@@ -7,8 +7,8 @@ Skills for free, self-hosted scraping libraries. No API key needed.
 
 ## Official
 
-- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 111.1K (+740 this week) · ⬇ 9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
-- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) by [API Anything](https://github.com/goodnight000/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.8K (+153 this week) · ⬇ 148 · 🆓 Free · `JSON`</sub>
+- [**scrapling-official**](https://github.com/D4Vinci/Scrapling/tree/main/agent-skill/Scrapling-Skill) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Adaptive scraping framework with stealth fetching, Cloudflare Turnstile handling, spiders and CLI extraction.<br><sub>⭐ 111.2K (+741 this week) · ⬇ 9K · 🆓 Free · `Anti-bot` · `JS` · `Crawl`</sub>
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) by [API Anything](https://github.com/goodnight000/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.8K (+161 this week) · ⬇ 151 · 🆓 Free · `JSON`</sub>
 
 <details><summary>Install</summary>
 

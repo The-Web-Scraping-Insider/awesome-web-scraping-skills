@@ -7,8 +7,8 @@ Scraping API & residential proxies · [https://pingnetwork.io](https://pingnetwo
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrape-web-page, web-pages-to-csv, compare-page-by-country](https://github.com/ping-network/web-scraping-skills/tree/main/skills) | Scraping APIs & Unblockers | 0 | – | 9.9 |
-| [residential-proxy-setup](https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup) | Proxies | 0 | – | 9.9 |
+| [scrape-web-page, web-pages-to-csv, compare-page-by-country](https://github.com/ping-network/web-scraping-skills/tree/main/skills) | Scraping APIs & Unblockers | 0 | – | 9.8 |
+| [residential-proxy-setup](https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup) | Proxies | 0 | – | 9.8 |
 
 - [**scrape-web-page, web-pages-to-csv, compare-page-by-country**](https://github.com/ping-network/web-scraping-skills/tree/main/skills) - Read public web pages as Markdown, collect fields from several pages into CSV or JSON, and compare one page across countries through the Ping Network MCP server or HTTP API.<br><sub>⭐ 0 · 🆓 Free · `JS` · `Markdown` · `JSON`</sub>
 - [**residential-proxy-setup**](https://github.com/ping-network/web-scraping-skills/tree/main/skills/residential-proxy-setup) - Connect Python requests, Scrapy, Playwright, Puppeteer or Node.js to Ping Network residential proxies and set the country and session.<br><sub>⭐ 0 · 🔑 API key · `Proxies` · `SDK`</sub>

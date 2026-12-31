@@ -7,13 +7,13 @@ Scraping & crawling API · [https://firecrawl.dev](https://firecrawl.dev)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Scraping APIs & Unblockers | 728 | 85.8K | 70.2 |
-| [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Crawling, Search & Extraction | 728 | 82.6K | 70.1 |
-| [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Scraper Building & SDKs | 220 | 64.9K | 64.6 |
+| [firecrawl-scrape](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) | Scraping APIs & Unblockers | 729 | 85.8K | 70.2 |
+| [firecrawl-crawl](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) | Crawling, Search & Extraction | 729 | 82.6K | 70.1 |
+| [firecrawl-build-*](https://github.com/firecrawl/skills/tree/main/skills/build) | Scraper Building & SDKs | 222 | 64.9K | 64.6 |
 
-- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 728 (+13 this week) · ⬇ 85.8K · 🔑 API key · `JS` · `Markdown`</sub>
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 728 (+13 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
-- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 220 (+10 this week) · ⬇ 64.9K · 🔑 API key · `SDK` · `JS`</sub>
+- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 729 (+9 this week) · ⬇ 85.8K · 🔑 API key · `JS` · `Markdown`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 729 (+9 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**firecrawl-build-***](https://github.com/firecrawl/skills/tree/main/skills/build) - Integrate Firecrawl's scrape, crawl and interact endpoints into application code, plus end-to-end workflow recipes.<br><sub>⭐ 222 (+11 this week) · ⬇ 64.9K · 🔑 API key · `SDK` · `JS`</sub>
 
 <details><summary>Install</summary>
 

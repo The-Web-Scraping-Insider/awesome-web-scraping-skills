@@ -7,7 +7,7 @@ Social media data API · [https://handlehaul.com](https://handlehaul.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [handlehaul](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) | Pre-built Scrapers & Data Feeds | 0 | – | 9.6 |
+| [handlehaul](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) | Pre-built Scrapers & Data Feeds | 0 | – | 9.4 |
 
 - [**handlehaul**](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) - Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 

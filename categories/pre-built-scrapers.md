@@ -7,20 +7,20 @@ Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…)
 
 ## Official
 
-- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) by [Apify](https://apify.com) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.6K (+11 this week) · ⬇ 18K · 🔑 API key · `JSON` · `Anti-bot`</sub>
-- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) by [Apify](https://apify.com) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 324 (+2 this week) · 🔑 API key · `JSON`</sub>
-- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) by [ScrapeAtlas](https://scrapeatlas.com) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 150 (+23 this week) · 🔑 API key · `JSON` · `Search`</sub>
+- [**apify-ultimate-scraper**](https://github.com/apify/agent-skills/tree/main/skills/apify-ultimate-scraper) by [Apify](https://apify.com) - Pick from 130+ curated Actors for social, search, maps and travel sites, falling back to the 30,000+ Actors in the Apify Store.<br><sub>⭐ 2.6K (+9 this week) · ⬇ 18.1K · 🔑 API key · `JSON` · `Anti-bot`</sub>
+- [**apify-ecommerce, apify-lead-generation and more**](https://github.com/apify/awesome-skills/tree/main/skills) by [Apify](https://apify.com) - Use-case skills (e-commerce, lead generation, audience analysis, ads intelligence) built on Apify Actors.<br><sub>⭐ 325 (+3 this week) · 🔑 API key · `JSON`</sub>
+- [**outlier-post-finder, comment-mining, social-listening-brief and more**](https://github.com/ScrapeAtlas/social-media-agent-skills) by [ScrapeAtlas](https://scrapeatlas.com) - Research workflows (outlier posts, comment mining, transcripts, social listening, ad teardowns, influencer prospecting) on public social media data through the ScrapeAtlas API or MCP server.<br><sub>⭐ 151 (+23 this week) · 🔑 API key · `JSON` · `Search`</sub>
+- [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) by [ScrapingRabbit](https://scrapingrabbit.com) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>⭐ 0 · ⬇ 2 · 🔑 API key · `JSON` · `Search`</sub>
 - [**thumbtack-reviews, autoscout24-listings, airbnb-listings and more**](https://github.com/carabain-digital/apify-agent-skills/tree/main/skills) by [Carabain Digital](https://apify.com/carabain-digital) - Collect customer reviews, car and real estate listings, job postings and other public data through Carabain Digital's Actors on Apify.<br><sub>⭐ 1 · 🔑 API key · `JSON`</sub>
-- [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) by [InsightSocial](https://www.insightsocial.app) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>⭐ 1 · 🔑 API key · `JSON` · `Search`</sub>
 - [**fieldgrid-web-data**](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) by [FieldGrid](https://fieldgrid-mcp.pages.dev) - Extract structured public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky through the FieldGrid remote MCP server.<br><sub>⭐ 0 · ⬇ 1 · 🆓 Free · `JSON` · `Search`</sub>
-- [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) by [ScrapingRabbit](https://scrapingrabbit.com) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>⭐ 0 · ⬇ 1 · 🔑 API key · `JSON` · `Search`</sub>
+- [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) by [InsightSocial](https://www.insightsocial.app) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>⭐ 1 · 🔑 API key · `JSON` · `Search`</sub>
 - [**social-media-api, tiktok-api, instagram-api and more**](https://github.com/nikhonit/social-media-api-skills) by [ScraperSocial](https://scrapersocial.com) - Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.<br><sub>⭐ 4 · 🔑 API key · `JSON`</sub>
+- [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) by [Piloterr](https://www.piloterr.com) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
 - [**find-business-leads, business-trust-check and more**](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) by [FuelMyAgent](https://fuelmyagent.com) - Build local business lists with phone, website and email from Google Maps, Yellow Pages and similar directories, and check BBB ratings, through Apify Actors.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 - [**web-scraping-api**](https://github.com/privatebyte-com/skills/tree/main/skills/web-scraping-api) by [PrivateByte](https://privatebyte.com/data) - Fetch structured JSON from public social, e-commerce, maps, jobs, finance, and web pages via the PrivateByte Data API.<br><sub>⭐ 0† · 🔑 API key · `JSON` · `Search` · `Markdown` · `SDK`</sub>
 - [**handlehaul**](https://github.com/handlehaul/handlehaul-skill/tree/main/handlehaul) by [HandleHaul](https://handlehaul.com) - Fetch public social media data through the HandleHaul API or MCP server for creator research, comment analysis and video transcripts.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 - [**social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp**](https://github.com/FeedMCP/skills) by [FeedMCP](https://feedmcp.com) - Read public posts, comments, video transcripts and ad libraries from social platforms through the FeedMCP API or MCP server, with a spending cap on each call.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 - [**google-maps-leads, sports-odds-history, amazon-best-sellers and more**](https://github.com/Aurelix-Solutions-Hub/aurelix-skills/tree/main/skills) by [Aurelix](https://apify.com/aurelix) - 15 skills that pick the right Aurelix Actor on Apify for leads, jobs, e-commerce, ad libraries, public records, reviews, transcripts and sports odds, with exact inputs and per-result prices.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
-- [**piloterr-website-capture, piloterr-web-search and more**](https://github.com/piloterr/skills/tree/main/skills) by [Piloterr](https://www.piloterr.com) - Company, people, job, product, real estate and social profile lookups on popular sites, plus web search, crawling, screenshots and unlocking of public pages through the Piloterr API.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Anti-bot` · `Search` · `Crawl`</sub>
 - [**socialfetch, social-research, reddit-research, youtube-transcripts and more**](https://github.com/social-freak-ltd/skills/tree/main/skills) by [Social Fetch](https://www.socialfetch.dev) - Research public profiles, posts, comments, ad libraries and video transcripts across Reddit, YouTube, TikTok, Instagram, X and LinkedIn via the Social Fetch REST API or hosted MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search` · `SDK`</sub>
 - [**brand-mention-scan, creator-vetting, subreddit-research and more**](https://github.com/shivanshmehendiratta/groundsocial-skills) by [Groundsocial](https://groundsocial.dev) - Research skills (brand mentions, competitor audits, creator vetting, subreddit research, TikTok trends, comment mining, YouTube transcripts) on public data through the Groundsocial API or MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 
@@ -30,17 +30,17 @@ Ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok…)
 npx skills add apify/agent-skills --skill apify-ultimate-scraper
 npx skills add apify/awesome-skills
 npx skills add ScrapeAtlas/social-media-agent-skills
-npx skills add carabain-digital/apify-agent-skills
-npx skills add insightsocial/skills
-npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
 npx skills add scrapingrabbit/scrapingrabbit-skills
+npx skills add carabain-digital/apify-agent-skills
+npx skills add fieldgridapi/fieldgrid-mcp --skill fieldgrid-web-data
+npx skills add insightsocial/skills
 npx skills add nikhonit/social-media-api-skills
+npx skills add piloterr/skills --all
 npx skills add FuelMyAgent/local-business-leads
 npx skills add privatebyte-com/skills --skill web-scraping-api
 npx skills add handlehaul/handlehaul-skill
 npx skills add FeedMCP/skills
 npx skills add Aurelix-Solutions-Hub/aurelix-skills
-npx skills add piloterr/skills --all
 npx skills add social-freak-ltd/skills
 npx skills add shivanshmehendiratta/groundsocial-skills
 ```

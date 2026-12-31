@@ -7,7 +7,7 @@ Scraping APIs · [https://hasdata.com](https://hasdata.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [hasdata agent-skills](https://hasdata.com/integrations/agent-skills) | Scraper Building & SDKs | 15 | – | 20.6 |
+| [hasdata agent-skills](https://hasdata.com/integrations/agent-skills) | Scraper Building & SDKs | 15 | – | 20.5 |
 
 - [**hasdata agent-skills**](https://hasdata.com/integrations/agent-skills) - Teach the agent to write scrapers on top of HasData's APIs, so the generated code stays in your project.<br><sub>⭐ 15 · 🔑 API key · `SDK` · `Anti-bot`</sub>
 

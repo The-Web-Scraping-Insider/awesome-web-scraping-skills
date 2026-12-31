@@ -7,7 +7,7 @@ YouTube transcript scraper on Apify · [https://apify.com/plainprobe](https://ap
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [youtube-transcript](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) | Platform-Specific | 0 | – | 9.4 |
+| [youtube-transcript](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) | Platform-Specific | 0 | – | 9.3 |
 
 - [**youtube-transcript**](https://github.com/Plainprobe/plainprobe-skills/tree/main/skills/youtube-transcript) - Get transcripts of YouTube videos, playlists, channels or search results as clean text, timestamped segments and RAG-ready chunks through the Plainprobe Actor on Apify.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 

@@ -7,9 +7,9 @@ Open-source Rust + V8 web engine · [https://diting.aginx.net](https://diting.ag
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [diting](https://github.com/yinnho/diting/blob/main/SKILL.md) | Browser Automation | 30 | 3 | 27.4 |
+| [diting](https://github.com/yinnho/diting/blob/main/SKILL.md) | Browser Automation | 31 | 3 | 27.5 |
 
-- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 30 (+4 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
+- [**diting**](https://github.com/yinnho/diting/blob/main/SKILL.md) - Read JavaScript-rendered pages as Markdown, search the web and click through sites with a self-hosted browser engine that runs without Chromium.<br><sub>⭐ 31 (+4 this week) · ⬇ 3 · 🆓 Free · `Browser` · `JS` · `Markdown` · `Search` · `JSON`</sub>
 
 <details><summary>Install</summary>
 

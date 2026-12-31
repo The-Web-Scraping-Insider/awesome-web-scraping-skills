@@ -7,7 +7,7 @@ Cloud browsers · [https://staticbox.co](https://staticbox.co)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [staticbox](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) | Browser Automation | 2 | – | 14.1 |
+| [staticbox](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) | Browser Automation | 2 | – | 14.2 |
 
 - [**staticbox**](https://github.com/staticbox-co/staticbox/tree/main/skills/staticbox) - Drive a hosted Chrome that keeps its tabs and sign-ins between sessions, to open pages, read text, fill in forms and take screenshots.<br><sub>⭐ 2 · 🔑 API key · `Browser` · `JS`</sub>
 
