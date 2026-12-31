@@ -118,6 +118,10 @@
   name: SearchApi
   site: https://www.searchapi.io
   kind: Search engine results & scraping API
+- id: searlo
+  name: Searlo
+  site: https://searlo.tech
+  kind: Live data API for search results & AI answers
 - id: steel
   name: Steel
   site: https://steel.dev

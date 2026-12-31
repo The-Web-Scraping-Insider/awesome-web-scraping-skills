@@ -511,6 +511,18 @@
   capabilities: [search, structured-extraction, js-rendering]
   install: npx skills add searchapi/agent-skills
   added: 2026-12-15
+- id: searlo-search
+  name: searlo-search
+  vendor: searlo
+  type: official-vendor
+  category: crawling-search
+  repo: searlo-tech/skills
+  url: https://github.com/searlo-tech/skills/tree/main/skills/searlo-search
+  description: Get search results pages with the AI Overview, news, maps, shopping, image and scholar results, and ChatGPT, Gemini and Copilot answers with their sources, as JSON through the Searlo API or its hosted MCP server.
+  paid_api: true
+  capabilities: [search, structured-extraction]
+  install: npx skills add searlo-tech/skills
+  added: 2026-12-31
 - id: scrapeatlas-social-media-agent-skills
   name: outlier-post-finder, comment-mining, social-listening-brief and more
   vendor: scrapeatlas
