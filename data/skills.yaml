@@ -1114,6 +1114,58 @@
   install: npx skills add FuelMyAgent/local-business-leads
   added: 2026-12-29
 
+- id: fuelmyagent-finance-markets-data
+  name: market-quotes, economic-data and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/finance-markets-data
+  url: https://github.com/FuelMyAgent/finance-markets-data/tree/main/skills
+  description: Collect market quotes, economic series, SEC 13F holdings, fund ratings and market news from public finance sites, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/finance-markets-data
+  added: 2026-12-31
+
+- id: fuelmyagent-software-market-research
+  name: app-review-analysis, software-alternatives and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/software-market-research
+  url: https://github.com/FuelMyAgent/software-market-research/tree/main/skills
+  description: Collect app store reviews and listings, software alternatives, GitHub repositories, developer questions and tech headlines, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/software-market-research
+  added: 2026-12-31
+
+- id: fuelmyagent-b2b-prospecting
+  name: linkedin-lookup, agency-finder and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/b2b-prospecting
+  url: https://github.com/FuelMyAgent/b2b-prospecting/tree/main/skills
+  description: Read company facts from LinkedIn links the user supplies, shortlist agencies from Clutch and enrich a B2B lead list, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/b2b-prospecting
+  added: 2026-12-31
+
+- id: fuelmyagent-scholarly-research
+  name: paper-search, citation-check and more
+  vendor: fuelmyagent
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: FuelMyAgent/scholarly-research
+  url: https://github.com/FuelMyAgent/scholarly-research/tree/main/skills
+  description: Find papers, citation counts, open access books, NASA reports and gene records from scholarly databases, through Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add FuelMyAgent/scholarly-research
+  added: 2026-12-31
+
 - id: soldfetch-ebay-data
   name: ebay-data
   vendor: soldfetch
