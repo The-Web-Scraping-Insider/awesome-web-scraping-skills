@@ -37,6 +37,20 @@
   skills_sh: scrapegraphai/just-scrape/just-scrape
   added: 2026-11-26
 
+- id: fetchfox-scrape
+  name: scrape
+  vendor: fetchfox
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: fetchfox-ai/skills
+  url: https://github.com/fetchfox-ai/skills/tree/main/plugins/fetchfox/skills/scrape
+  description: Find a FetchFox scraper, inspect its fields and reuse it through MCP for fast, low-cost repeat extractions into JSON or CSV.
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx skills add fetchfox-ai/skills --skill scrape
+  skills_sh: fetchfox-ai/skills/scrape
+  added: 2026-12-31
+
 - id: firecrawl-scrape
   name: firecrawl-scrape
   vendor: firecrawl

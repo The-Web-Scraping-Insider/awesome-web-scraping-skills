@@ -46,6 +46,10 @@
   name: FeedMCP
   site: https://feedmcp.com
   kind: Social data API
+- id: fetchfox
+  name: FetchFox
+  site: https://fetchfox.ai/
+  kind: Web scraping API and reusable scraper bots
 - id: firecrawl
   name: Firecrawl
   site: https://firecrawl.dev
