@@ -270,3 +270,7 @@
   name: Wayfern
   site: https://wayfern.com
   kind: Hosted browser & scraping API
+- id: tavonilo
+  name: Tavonilo
+  site: https://apify.com/beloved_treeline
+  kind: B2B lead enrichment and regional auction Actors on Apify
