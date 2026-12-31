@@ -1319,3 +1319,16 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+
+- id: forge-data-youtube-comment-inbox
+  name: apify-youtube-comment-inbox
+  vendor: forge-data
+  type: official-vendor
+  category: platform-specific
+  repo: forgedatatools/youtube-comment-inbox
+  url: https://github.com/forgedatatools/youtube-comment-inbox/tree/main/skills/apify-youtube-comment-inbox
+  description: Monitor public YouTube channels and videos for new comments and replies and group viewer questions into a recurring digest.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add forgedatatools/youtube-comment-inbox --skill apify-youtube-comment-inbox
+  added: 2026-12-31

@@ -270,3 +270,7 @@
   name: Wayfern
   site: https://wayfern.com
   kind: Hosted browser & scraping API
+- id: forge-data
+  name: Forge Data
+  site: https://apify.com/forge-data
+  kind: Pre-built scrapers on Apify
