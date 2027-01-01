@@ -1319,3 +1319,16 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+
+- id: kestrel-data
+  name: kestrel-data
+  vendor: kestrel-data
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: kestreldatadev-lgtm/kestrel-data-mcp
+  url: https://github.com/kestreldatadev-lgtm/kestrel-data-mcp/tree/main/skills/kestrel-data
+  description: Extract YouTube transcripts, Google News market signals, remote and ATS tech jobs, App Store reviews, website SEO audits and SEC Form D filings via zero-auth Remote MCP or Apify Pay-Per-Event Actors.
+  paid_api: false
+  capabilities: [structured-extraction, search]
+  install: npx skills add kestreldatadev-lgtm/kestrel-data-mcp --skill kestrel-data
+  added: 2027-01-01
