@@ -270,3 +270,7 @@
   name: Wayfern
   site: https://wayfern.com
   kind: Hosted browser & scraping API
+- id: kestrel-data
+  name: Kestrel Data
+  site: https://kestreldata.pages.dev
+  kind: Zero-auth MCP server and Pay-Per-Event scrapers on Apify
