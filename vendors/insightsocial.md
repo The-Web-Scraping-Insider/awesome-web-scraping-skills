@@ -7,7 +7,7 @@ Social media data API · [https://www.insightsocial.app](https://www.insightsoci
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [insightsocial](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) | Pre-built Scrapers & Data Feeds | 1 | – | 12.1 |
+| [insightsocial](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) | Pre-built Scrapers & Data Feeds | 1 | – | 12.0 |
 
 - [**insightsocial**](https://github.com/insightsocial/skills/tree/main/skills/insightsocial) - Fetch public social media profiles, posts, comments and transcripts, plus reviews and listings from other sites, through the InsightSocial API, checking the price before each call.<br><sub>⭐ 1 · 🔑 API key · `JSON` · `Search`</sub>
 

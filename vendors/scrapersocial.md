@@ -7,7 +7,7 @@ Social media data API · [https://scrapersocial.com](https://scrapersocial.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [social-media-api, tiktok-api, instagram-api and more](https://github.com/nikhonit/social-media-api-skills) | Pre-built Scrapers & Data Feeds | 4 | – | 10.6 |
+| [social-media-api, tiktok-api, instagram-api and more](https://github.com/nikhonit/social-media-api-skills) | Pre-built Scrapers & Data Feeds | 4 | – | 10.5 |
 
 - [**social-media-api, tiktok-api, instagram-api and more**](https://github.com/nikhonit/social-media-api-skills) - Look up public profiles, posts, comments, search results and video transcripts on TikTok, Instagram, LinkedIn, X and other social platforms through the ScraperSocial API.<br><sub>⭐ 4 · 🔑 API key · `JSON`</sub>
 

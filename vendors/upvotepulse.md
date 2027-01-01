@@ -7,7 +7,7 @@ Read-only Reddit public data & monitoring API · [https://upvotepulse.com/](http
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [reddit-thread-research](https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research) | Platform-Specific | 0 | – | 9.7 |
+| [reddit-thread-research](https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research) | Platform-Specific | 0 | – | 9.6 |
 
 - [**reddit-thread-research**](https://github.com/upvotepulse/upvotepulse-mcp/tree/main/skills/reddit-thread-research) - Search public Reddit posts and read nested comment trees and author snapshots through the UpvotePulse read-only MCP server.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 

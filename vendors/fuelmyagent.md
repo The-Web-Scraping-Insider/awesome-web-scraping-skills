@@ -7,7 +7,7 @@ Pre-built scrapers on Apify · [https://fuelmyagent.com](https://fuelmyagent.com
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [find-business-leads, business-trust-check and more](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 10.0 |
+| [find-business-leads, business-trust-check and more](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.9 |
 
 - [**find-business-leads, business-trust-check and more**](https://github.com/FuelMyAgent/local-business-leads/tree/main/skills) - Build local business lists with phone, website and email from Google Maps, Yellow Pages and similar directories, and check BBB ratings, through Apify Actors.<br><sub>⭐ 0 · 🔑 API key · `JSON`</sub>
 

@@ -7,15 +7,15 @@ Proxies, unblocker & scraping APIs · [https://brightdata.com](https://brightdat
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrape](https://github.com/brightdata/skills/tree/main/skills/scrape) | Scraping APIs & Unblockers | 276 | 11.6K | 60.3 |
-| [search](https://github.com/brightdata/skills/tree/main/skills/search) | Crawling, Search & Extraction | 276 | 8.2K | 59.3 |
-| [fetch](https://github.com/brightdata/skills/tree/main/skills/fetch) | Scraping APIs & Unblockers | 276 | 670 | 51.6 |
-| [browser](https://github.com/brightdata/skills/tree/main/skills/browser) | Browser Automation | 276 | – | 31.6 |
+| [scrape](https://github.com/brightdata/skills/tree/main/skills/scrape) | Scraping APIs & Unblockers | 277 | 11.7K | 60.4 |
+| [search](https://github.com/brightdata/skills/tree/main/skills/search) | Crawling, Search & Extraction | 277 | 8.3K | 59.3 |
+| [fetch](https://github.com/brightdata/skills/tree/main/skills/fetch) | Scraping APIs & Unblockers | 277 | 738 | 51.9 |
+| [browser](https://github.com/brightdata/skills/tree/main/skills/browser) | Browser Automation | 277 | – | 31.6 |
 
-- [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 276 (+1 this week) · ⬇ 11.6K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
-- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.2K · 🔑 API key · `Search` · `JSON`</sub>
-- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 276 (+1 this week) · ⬇ 670 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
-- [**browser**](https://github.com/brightdata/skills/tree/main/skills/browser) - Move Playwright, Puppeteer or Selenium scripts that get blocked locally onto Bright Data's cloud Browser API over CDP.<br><sub>⭐ 276 (+1 this week) · 🔑 API key · `Browser` · `Anti-bot` · `Proxies`</sub>
+- [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 277 (+2 this week) · ⬇ 11.7K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
+- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 277 (+2 this week) · ⬇ 8.3K · 🔑 API key · `Search` · `JSON`</sub>
+- [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 277 (+2 this week) · ⬇ 738 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
+- [**browser**](https://github.com/brightdata/skills/tree/main/skills/browser) - Move Playwright, Puppeteer or Selenium scripts that get blocked locally onto Bright Data's cloud Browser API over CDP.<br><sub>⭐ 277 (+2 this week) · 🔑 API key · `Browser` · `Anti-bot` · `Proxies`</sub>
 
 <details><summary>Install</summary>
 

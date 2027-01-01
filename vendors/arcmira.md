@@ -7,7 +7,7 @@ YouTube transcript search and monitoring API · [https://arcmira.com](https://ar
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [youtube-transcript-search](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) | Platform-Specific | 31 | – | 23.1 |
+| [youtube-transcript-search](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) | Platform-Specific | 31 | – | 23.0 |
 
 - [**youtube-transcript-search**](https://github.com/arcmira/mcp/tree/master/plugins/arcmira/skills/youtube-transcript-search) - Search spoken quotes across YouTube transcripts and fetch timestamped transcript windows as structured JSON.<br><sub>⭐ 31 · 🔑 API key · `JSON` · `Search`</sub>
 

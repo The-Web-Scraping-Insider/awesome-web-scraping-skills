@@ -7,7 +7,7 @@ Social data API · [https://feedmcp.com](https://feedmcp.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp](https://github.com/FeedMCP/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.3 |
+| [social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp](https://github.com/FeedMCP/skills) | Pre-built Scrapers & Data Feeds | 0 | – | 9.2 |
 
 - [**social-listening-research, video-transcript-research, competitor-ad-intelligence, feedmcp**](https://github.com/FeedMCP/skills) - Read public posts, comments, video transcripts and ad libraries from social platforms through the FeedMCP API or MCP server, with a spending cap on each call.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 

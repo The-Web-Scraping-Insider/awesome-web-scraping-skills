@@ -7,14 +7,14 @@ Crawl whole sites, search the web and turn pages into clean markdown or JSON.
 
 ## Official
 
-- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 729 (+9 this week) · ⬇ 82.6K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
-- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 504 · ⬇ 45.7K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
-- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 276 (+1 this week) · ⬇ 8.2K · 🔑 API key · `Search` · `JSON`</sub>
-- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) by [Keenable](https://keenable.ai) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+2 this week) · ⬇ 7 · 🆓 Free · `Search` · `Markdown`</sub>
-- [**webcrawl-crawl**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) by [Webcrawl](https://webcrawl.app) - Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.<br><sub>⭐ 18† · ⬇ 15 · 🆓 Free · `Crawl` · `Markdown` · `JSON` · `Search`</sub>
+- [**firecrawl-crawl**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-crawl) by [Firecrawl](https://firecrawl.dev) - Bulk-extract content from a whole website or one section of it.<br><sub>⭐ 731 (+10 this week) · ⬇ 82.7K · 🔑 API key · `Crawl` · `JS` · `Markdown`</sub>
+- [**tavily-search**](https://github.com/tavily-ai/skills/tree/main/skills/core/tavily-search) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and whole-site crawling through the Tavily CLI.<br><sub>⭐ 504 · ⬇ 45.8K · 🔑 API key · `Search` · `Crawl` · `Markdown`</sub>
+- [**search**](https://github.com/brightdata/skills/tree/main/skills/search) by [Bright Data](https://brightdata.com) - Get structured results from Google, Bing, Yandex and other search engines, including AI Mode and news, shopping and maps results, via the SERP API.<br><sub>⭐ 277 (+2 this week) · ⬇ 8.3K · 🔑 API key · `Search` · `JSON`</sub>
+- [**keenable, keenable-search, keenable-fetch and more**](https://github.com/keenableai/keenable-cli/tree/main/skills) by [Keenable](https://keenable.ai) - Web search, page reading as clean markdown, cited multi-source research and docs lookup through the Keenable CLI.<br><sub>⭐ 15 (+2 this week) · ⬇ 8 · 🆓 Free · `Search` · `Markdown`</sub>
+- [**webcrawl-crawl**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) by [Webcrawl](https://webcrawl.app) - Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.<br><sub>⭐ 18† · ⬇ 16 · 🆓 Free · `Crawl` · `Markdown` · `JSON` · `Search`</sub>
+- [**webcrawl-web-search**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) by [Webcrawl](https://webcrawl.app) - Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.<br><sub>⭐ 18† · ⬇ 1 · 🆓 Free · `Search` · `Markdown`</sub>
 - [**scrapfly-extraction, scrapfly-crawler, scrapfly-browser and more**](https://github.com/scrapfly/skills/tree/main/skills) by [Scrapfly](https://scrapfly.io) - LLM and template extraction, whole-site crawling, cloud Playwright browsers, plus CLI and TypeScript, Go and Rust SDK skills.<br><sub>⭐ 7 (+1 this week) · 🔑 API key · `Crawl` · `JSON` · `Browser` · `SDK`</sub>
 - [**searchapi**](https://github.com/SearchApi/Agent-skills/tree/main/skills/searchapi) by [SearchApi](https://www.searchapi.io) - Get Google, Bing, YouTube, Amazon, Maps, Shopping, News and other search results through the SearchApi API (JSON) or its hosted MCP server, and fetch the HTML of any public page, with or without running its JavaScript.<br><sub>⭐ 9 · 🔑 API key · `Search` · `JSON` · `JS`</sub>
-- [**webcrawl-web-search**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) by [Webcrawl](https://webcrawl.app) - Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.<br><sub>⭐ 18† · 🆓 Free · `Search` · `Markdown`</sub>
 - [**url-to-markdown**](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) by [ReplyNodes](https://replynodes.com) - Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.<br><sub>⭐ 3† · 🆓 Free · `Markdown`</sub>
 - [**magpie**](https://github.com/motherlodelab/magpie/tree/master/skill) by [Magpie](https://magpiescraper.com) - Fetch any page, crawl sites and extract schema-driven JSON or clean markdown from the command line.<br><sub>⭐ 0 · 🆓 Free · `Crawl` · `JSON` · `Markdown` · `Search` · `Anti-bot`</sub>
 - [**citrel-url-to-markdown**](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) by [Citrel Reader](https://reader.citrel.ai) - Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.<br><sub>⭐ 0 · 🆓 Free · `JS` · `Markdown`</sub>
@@ -28,9 +28,9 @@ npx skills add tavily-ai/skills --skill tavily-search
 npx skills add brightdata/skills --skill search
 npx skills add keenableai/keenable-cli
 npx skills add brainfish-ai/webcrawl --skill webcrawl-crawl
+npx skills add brainfish-ai/webcrawl --skill webcrawl-web-search
 npx skills add scrapfly/skills
 npx skills add searchapi/agent-skills
-npx skills add brainfish-ai/webcrawl --skill webcrawl-web-search
 npx skills add https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
 npx skills add motherlodelab/magpie
 npx skills add guptaprakhariitr/citrel-skills

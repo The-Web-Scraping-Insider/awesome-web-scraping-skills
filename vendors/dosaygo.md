@@ -7,7 +7,7 @@ Browser automation CLI & MCP server (paid license) · [https://gripui.com/docs](
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [gripui-cli](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) | Browser Automation | 0 | – | 8.7 |
+| [gripui-cli](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) | Browser Automation | 0 | – | 8.6 |
 
 - [**gripui-cli**](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) - Drive your own local Chrome or Firefox through page snapshots and numbered action refs, reusing signed-in sessions and handing CAPTCHAs and MFA to a person.<br><sub>⭐ 0 · 🔑 API key · `Browser`</sub>
 

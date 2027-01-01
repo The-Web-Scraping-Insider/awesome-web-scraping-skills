@@ -7,7 +7,7 @@ URL to markdown API for agents · [https://reader.citrel.ai](https://reader.citr
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [citrel-url-to-markdown](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) | Crawling, Search & Extraction | 0 | – | 9.8 |
+| [citrel-url-to-markdown](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) | Crawling, Search & Extraction | 0 | – | 9.7 |
 
 - [**citrel-url-to-markdown**](https://github.com/guptaprakhariitr/citrel-skills/tree/main/skills/citrel-url-to-markdown) - Read a public web page, PDF or JavaScript app as markdown, and report bot checks, logins and paywalls instead of getting around them.<br><sub>⭐ 0 · 🆓 Free · `JS` · `Markdown`</sub>
 

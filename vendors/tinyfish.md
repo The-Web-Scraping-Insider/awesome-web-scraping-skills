@@ -7,9 +7,9 @@ Web search, fetch & web agent API · [https://www.tinyfish.ai](https://www.tinyf
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) | Browser Automation | 2.4K | 4.1K | 59.2 |
+| [use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) | Browser Automation | 2.4K | 4.1K | 59.1 |
 
-- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† (+2 this week) · ⬇ 4.1K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
+- [**use-tinyfish**](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish) - Search the web, fetch URLs as markdown, and run a web agent that clicks, fills forms and returns JSON, through the TinyFish CLI.<br><sub>⭐ 2.4K† (+1 this week) · ⬇ 4.1K · 🔑 API key · `Search` · `JS` · `Markdown` · `Browser` · `JSON`</sub>
 
 <details><summary>Install</summary>
 

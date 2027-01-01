@@ -7,7 +7,7 @@ Proxies · [https://proxy.monster](https://proxy.monster)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [proxy-monster](https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster) | Proxies | 0 | – | 9.4 |
+| [proxy-monster](https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster) | Proxies | 0 | – | 9.3 |
 
 - [**proxy-monster**](https://github.com/proxy-monster/docs/tree/main/skills/proxy-monster) - Generate proxy lists with country targeting and rotating or sticky sessions, write connection code, and check or order proxies through the proxy.monster MCP server or REST API.<br><sub>⭐ 0 · 🔑 API key · `Proxies` · `SDK`</sub>
 
