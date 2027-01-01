@@ -805,6 +805,20 @@
   install: npx skills add Sucukdeluxe/tabgecko-mcp --skill tabgecko-browser
   added: 2026-12-23
 
+
+- id: chronovm-browser-swarm
+  name: chronovm-browser-swarm
+  vendor: chronovm
+  type: official-vendor
+  category: browser-automation
+  repo: apenugon/chronovm
+  url: https://github.com/apenugon/chronovm/tree/main/skills/chronovm-browser-swarm
+  description: Run parallel headless Playwright/Chromium browser automation and extraction agents inside isolated bare-metal Linux KVM microVMs via MCP or Python SDK.
+  paid_api: false
+  capabilities: [browser-control, js-rendering, structured-extraction, sdk-guides]
+  install: npx skills add apenugon/chronovm --skill chronovm-browser-swarm
+  added: 2027-01-01
+
 # --------------------------------------------------------------------------
 # Community
 # --------------------------------------------------------------------------
