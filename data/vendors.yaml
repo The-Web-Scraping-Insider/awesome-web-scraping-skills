@@ -26,6 +26,10 @@
   name: Browser Use
   site: https://browser-use.com
   kind: Open-source browser agent
+- id: chronovm
+  name: ChronoVM
+  site: https://chronovm.com
+  kind: Bare-metal Linux KVM microVM sandboxes for parallel browser & scraping swarms
 - id: crawlbase
   name: Crawlbase
   site: https://crawlbase.com
