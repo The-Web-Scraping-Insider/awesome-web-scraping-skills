@@ -1319,3 +1319,16 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+
+- id: tavonilo-scraping-skills
+  name: b2b-lead-enrichment, jp-auction-arbitrage
+  vendor: tavonilo
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: peikun355/tavonilo-scraping-skills
+  url: https://github.com/peikun355/tavonilo-scraping-skills/tree/main/skills
+  description: Enrich B2B domains with MX-verified emails and DNS tech stacks, or analyze Yahoo! Auctions Japan listings against closed sold medians via Apify Actors.
+  paid_api: true
+  capabilities: [structured-extraction, anti-bot]
+  install: npx skills add peikun355/tavonilo-scraping-skills
+  added: 2026-12-31
