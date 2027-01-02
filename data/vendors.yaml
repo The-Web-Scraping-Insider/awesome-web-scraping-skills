@@ -62,6 +62,10 @@
   name: Keenable
   site: https://keenable.ai
   kind: Search & fetch API for AI agents
+- id: marketscope
+  name: MarketScope
+  site: https://marketscope.windseed.app
+  kind: SaaS pricing, app store, and digital product intelligence API
 - id: microsoft
   name: Microsoft
   site: https://playwright.dev
