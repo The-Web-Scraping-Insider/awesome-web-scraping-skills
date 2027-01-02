@@ -7,7 +7,7 @@ Anti-detect browser with MCP & RPA · [https://tabgecko.com](https://tabgecko.co
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [tabgecko-browser](https://github.com/Sucukdeluxe/tabgecko-mcp) | Browser Automation | 0 | – | 9.6 |
+| [tabgecko-browser](https://github.com/Sucukdeluxe/tabgecko-mcp) | Browser Automation | 0 | – | 9.4 |
 
 - [**tabgecko-browser**](https://github.com/Sucukdeluxe/tabgecko-mcp) - Control isolated Chromium and Firefox browser profiles, per-profile proxies, cookies, DevTools, and page actions through TabGecko MCP or CLI.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `Browser` · `JS` · `Markdown` · `Proxies`</sub>
 

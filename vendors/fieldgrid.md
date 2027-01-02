@@ -7,7 +7,7 @@ Public web data MCP server and REST API · [https://fieldgrid-mcp.pages.dev](htt
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) | Pre-built Scrapers & Data Feeds | 0 | 1 | 12.1 |
+| [fieldgrid-web-data](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) | Pre-built Scrapers & Data Feeds | 0 | 1 | 12.0 |
 
 - [**fieldgrid-web-data**](https://github.com/fieldgridapi/fieldgrid-mcp/tree/main/skills/fieldgrid-web-data) - Extract structured public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky through the FieldGrid remote MCP server.<br><sub>⭐ 0 · ⬇ 1 · 🆓 Free · `JSON` · `Search`</sub>
 

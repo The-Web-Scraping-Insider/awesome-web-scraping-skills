@@ -7,7 +7,7 @@ App Store & Google Play intelligence API · [https://asoapi.dev](https://asoapi.
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [open-aso](https://github.com/Weld00/open-aso) | Platform-Specific | 0 | – | 7.6 |
+| [open-aso](https://github.com/Weld00/open-aso) | Platform-Specific | 0 | – | 7.4 |
 
 - [**open-aso**](https://github.com/Weld00/open-aso) - Fetch App Store and Google Play app details, reviews, charts and keyword data through ASOAPI for competitor and app store optimization research.<br><sub>⭐ 0 · 🔑 API key · `JSON` · `Search`</sub>
 

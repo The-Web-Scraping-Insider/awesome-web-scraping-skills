@@ -7,7 +7,7 @@ YouTube, TikTok and Instagram transcript API · [https://transcriptfetch.com](ht
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [youtube-transcript](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) | Platform-Specific | 3 | – | 14.1 |
+| [youtube-transcript](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) | Platform-Specific | 3 | – | 14.0 |
 
 - [**youtube-transcript**](https://github.com/TranscriptFetch/youtube-transcript-skill/tree/main/skills/youtube-transcript) - Get YouTube video transcripts with timestamps, with AI transcription when a video has no captions, and find videos by search, channel or playlist through the TranscriptFetch API.<br><sub>⭐ 3 · 🔑 API key · `JSON` · `Search`</sub>
 

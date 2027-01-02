@@ -7,7 +7,7 @@ Hosted browser & scraping API · [https://wayfern.com](https://wayfern.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [wayfern](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) | Scraping APIs & Unblockers | 0 | – | 10.0 |
+| [wayfern](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) | Scraping APIs & Unblockers | 0 | – | 9.9 |
 
 - [**wayfern**](https://github.com/zhom/wayfern-mcp/tree/main/skills/wayfern) - Read web pages as markdown, search Google, Bing and DuckDuckGo, extract JSON, map and crawl sites, and take screenshots through the Wayfern API.<br><sub>⭐ 0 · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search` · `Markdown`</sub>
 

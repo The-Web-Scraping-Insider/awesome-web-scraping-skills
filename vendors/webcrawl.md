@@ -7,8 +7,8 @@ Open-source web search, scrape, map and crawl · [https://webcrawl.app](https://
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [webcrawl-crawl](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) | Crawling, Search & Extraction | 18 | 16 | 24.9 |
-| [webcrawl-web-search](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) | Crawling, Search & Extraction | 18 | 1 | 18.3 |
+| [webcrawl-crawl](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) | Crawling, Search & Extraction | 18 | 16 | 24.8 |
+| [webcrawl-web-search](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) | Crawling, Search & Extraction | 18 | 1 | 18.2 |
 
 - [**webcrawl-crawl**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-crawl) - Scrape a URL into clean Markdown, crawl pages under a site, map the URLs on a domain and extract structured data.<br><sub>⭐ 18† · ⬇ 16 · 🆓 Free · `Crawl` · `Markdown` · `JSON` · `Search`</sub>
 - [**webcrawl-web-search**](https://github.com/brainfish-ai/webcrawl/tree/main/.agents/skills/webcrawl-web-search) - Search the live web, rank results, optionally read the top pages and return Markdown with cited source URLs.<br><sub>⭐ 18† · ⬇ 1 · 🆓 Free · `Search` · `Markdown`</sub>

@@ -7,7 +7,7 @@ Web data API and MCP server for AI agents · [https://replynodes.com](https://re
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [url-to-markdown](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) | Crawling, Search & Extraction | 3 | – | 12.0 |
+| [url-to-markdown](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) | Crawling, Search & Extraction | 3 | – | 11.9 |
 
 - [**url-to-markdown**](https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown) - Fetch a public web page as clean Markdown for LLM context through the keyless ReplyNodes Markdown endpoint.<br><sub>⭐ 3† · 🆓 Free · `Markdown`</sub>
 

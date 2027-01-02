@@ -7,9 +7,9 @@ Cloud browsers · [https://www.browserbase.com](https://www.browserbase.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [browser, fetch, functions and more](https://github.com/browserbase/skills/tree/main/skills) | Browser Automation | 3.8K | 6.3K | 67.0 |
+| [browser, fetch, functions and more](https://github.com/browserbase/skills/tree/main/skills) | Browser Automation | 3.8K | 6.3K | 66.9 |
 
-- [**browser, fetch, functions and more**](https://github.com/browserbase/skills/tree/main/skills) - Automate cloud browsers with the browse CLI, fetch pages through the Fetch API, and deploy browser automations as serverless functions.<br><sub>⭐ 3.8K (+6 this week) · ⬇ 6.3K · 🔑 API key · `Browser` · `JS` · `Anti-bot`</sub>
+- [**browser, fetch, functions and more**](https://github.com/browserbase/skills/tree/main/skills) - Automate cloud browsers with the browse CLI, fetch pages through the Fetch API, and deploy browser automations as serverless functions.<br><sub>⭐ 3.8K (+10 this week) · ⬇ 6.3K · 🔑 API key · `Browser` · `JS` · `Anti-bot`</sub>
 
 <details><summary>Install</summary>
 

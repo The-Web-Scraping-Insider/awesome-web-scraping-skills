@@ -7,9 +7,9 @@ Open-source tool for calling websites as JSON APIs · [https://github.com/goodni
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) | Open-Source Libraries | 4.8K | 153 | 58.0 |
+| [api-anything](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) | Open-Source Libraries | 4.9K | 157 | 58.1 |
 
-- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.8K (+161 this week) · ⬇ 153 · 🆓 Free · `JSON`</sub>
+- [**api-anything**](https://github.com/goodnight000/api-anything/tree/main/skills/api-anything) - Get data from a website through its own requests, from a shared catalog of learned operations or by learning a missing one, and return it as JSON.<br><sub>⭐ 4.9K (+166 this week) · ⬇ 157 · 🆓 Free · `JSON`</sub>
 
 <details><summary>Install</summary>
 

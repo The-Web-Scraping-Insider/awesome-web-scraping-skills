@@ -7,7 +7,7 @@ Web data API · [https://scrapingrabbit.com](https://scrapingrabbit.com)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [scrapingrabbit](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) | Pre-built Scrapers & Data Feeds | 0 | 2 | 13.4 |
+| [scrapingrabbit](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) | Pre-built Scrapers & Data Feeds | 0 | 2 | 13.3 |
 
 - [**scrapingrabbit**](https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/main/skills/scrapingrabbit) - Fetch YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google and SEO data as JSON through the ScrapingRabbit API.<br><sub>⭐ 0 · ⬇ 2 · 🔑 API key · `JSON` · `Search`</sub>
 
