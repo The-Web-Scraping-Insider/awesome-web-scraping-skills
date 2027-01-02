@@ -1319,3 +1319,16 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+
+- id: socialscrape
+  name: socialscrape
+  vendor: socialscrape
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: SocialScraper/socialscrape-skills
+  url: https://github.com/SocialScraper/socialscrape-skills/tree/main/skills/socialscrape
+  description: Fetch profiles, posts, comments, search results, ads and transcripts from social platforms through the SocialScrape API, CLI or MCP server, with rules for paging, retries and spending.
+  paid_api: true
+  capabilities: [structured-extraction, search]
+  install: npx skills add SocialScraper/socialscrape-skills
+  added: 2026-12-30

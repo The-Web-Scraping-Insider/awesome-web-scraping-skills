@@ -270,3 +270,7 @@
   name: Wayfern
   site: https://wayfern.com
   kind: Hosted browser & scraping API
+- id: socialscrape
+  name: SocialScrape
+  site: https://socialscrape.dev
+  kind: Social media data API
