@@ -1319,3 +1319,17 @@
   capabilities: [anti-bot, js-rendering, crawling, structured-extraction, search, markdown-output]
   install: npx skills add zhom/wayfern-mcp
   added: 2026-12-30
+
+- id: biomee-b2b-domain-lead-enrichment
+  name: b2b-domain-lead-enrichment
+  vendor: biomee
+  type: official-vendor
+  category: pre-built-scrapers
+  repo: biome-venture/apify-b2b-workflows
+  url: https://github.com/biome-venture/apify-b2b-workflows/tree/main/skills/b2b-domain-lead-enrichment
+  catalog: true
+  description: Enrich company domains with deduplicated business emails, live DNS MX, SPF and DMARC verification, detected tech stack, and hiring or pricing signals via pure HTTP.
+  paid_api: true
+  capabilities: [structured-extraction, crawling]
+  install: npx skills add biome-venture/apify-b2b-workflows --skill b2b-domain-lead-enrichment
+  added: 2026-12-29
